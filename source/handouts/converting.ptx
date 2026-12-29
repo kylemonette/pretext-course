@@ -70,7 +70,7 @@
       <p>
         Here is one problem from a <latex/> worksheet:
       </p>
-      <program language="latex">
+      <program>
         <code><![CDATA[
 \item Consider the linear system
 \begin{align*}

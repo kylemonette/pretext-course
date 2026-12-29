@@ -11,7 +11,7 @@
     <!--     pretext build course                                            -->
     <!--     pretext view course                                             -->
     <target name="course" source="main.ptx" format="html"
-            publication="publication.ptx" deploy-dir="course"/>
+            publication="publication.ptx"/>
 
     <!-- The whole course as one PDF:   pretext build print                  -->
     <target name="print" source="main.ptx" format="pdf"
@@ -29,18 +29,6 @@
     <target name="worksheets-scorm" source="main.ptx" format="html"
             publication="publication.ptx" compression="scorm"
             divisions="worksheet"/>
-
-    <!-- Stand-alone documents that are not part of the course site, such as -->
-    <!-- a slide deck.  Name the file when you build, for example:           -->
-    <!--     pretext build slides -i source/slides/slides.ptx                -->
-    <target name="pdf" standalone="yes" format="pdf"
-            output-dir="pdfs" publication="publication_standalone.ptx"/>
-    <target name="slides" standalone="yes" format="revealjs"
-            output-dir="slides" publication="publication-slides.ptx"/>
-    <target name="slides-annotated" standalone="yes" format="revealjs"
-            output-dir="slides" publication="publication-slides-annotated.ptx"/>
-    <target name="scorm" standalone="yes" format="html" compression="scorm"
-            output-dir="scorms" publication="publication_standalone.ptx"/>
 
   </targets>
 </project>
