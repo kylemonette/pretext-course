@@ -52,7 +52,7 @@
 
   <page>
     <paragraphs>
-      <title>The Lines That Matter</title>
+      <title>Components and Workspace</title>
       <p>
         The source of that example holds both versions at once.
         Each has a label, called a <attr>component</attr>:
@@ -81,16 +81,10 @@
       <p>
         Anything with a label that is not on the list is left out of the site.
         Anything with no label always appears, so most of your writing needs no label at all.
-        The question after the example uses the same idea with two ordinary paragraphs, which suits short answers.
       </p>
-    </paragraphs>
 
-    <paragraphs>
-      <title>Names Worth Copying</title>
       <p>
-        <pretext/> does not care what the labels are called.
-        I use the section number, then <c>_space</c> or <c>_sol</c>.
-        In week ten you can then read the list and know exactly what students see.
+          If you don't want to release an entire section at once, you can always use multiple components <c>sec11a_sol</c>, <c>sec11b_sol</c>, etc.
       </p>
     </paragraphs>
 

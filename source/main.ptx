@@ -75,14 +75,72 @@
     </chapter>
 
     <chapter xml:id="semester">
-      <title>Running the Semester</title>
-      <introduction>
-        <p>
-          The weekly routine, and three ways to give the course to your students.
-        </p>
-      </introduction>
+      <title>Sharing and Updating Course</title>
       <xi:include href="./handouts/semester.ptx"/>
     </chapter>
+
+    <chapter xml:id="final_notes">
+    <title>Random Bits of Advice</title>
+
+<paragraphs>
+<title>Viewing Output</title>
+            <p>
+                When viewing the full document in your browser (via the <pretext/> tools option in VS-Code), open this link in a private (incognito) browser. Depending on your cookie settings, you may see leftovers from your last build.
+            </p>
+</paragraphs>
+
+<paragraphs>
+<title>Clean Output</title>
+            <p>
+                Say you build a worksheet for the future and don't want to deploy it (i.e., make it available) quite yet. This means that you included it in your <c>main.ptx</c> file and then either removed that line or commented it out for later. This is fine, but there is a danger. If you now deploy the project as-is, that page is actually accessible even though it will not appear in the table of contents. A clever student may realize the pattern and try to access the URL with <q>worksheet_10</q> successfully, despite it not being linked from anywhere, because the html page was built at one point and never cleared. To prevent this, use <c>pretext build course --clean</c> to remove all previously-built html files. Now, you can safely deploy the page as normal, and the html page for worksheet 10, say, that was previously there is now deleted. This never impacts your source <c>.ptx</c> files! When you are ready to publish this page, simply add it back to <c>main.ptx</c>, build again, and deploy.
+            </p>
+</paragraphs>
+
+<paragraphs>
+<title>Build, then Deploy</title>
+            <p>
+                It is necessary to build the course first before deploying. If you make edits and do not build first, the project will deploy without these changes.
+            </p>
+</paragraphs>
+        
+<paragraphs><title>Upgrade and Update Often</title>
+<p>
+    You should be upgrading <pretext/> often. This can be done in the terminal via <c>pretext upgrade</c> for offline setups.
+Then, for every project, navigate to the main directory and run <c>pretext update-project</c> to tell the software to use the latest version for your course.
+Bugs are being fixed all the time, and new features are always being added, so this is important!
+</p>
+</paragraphs> 
+
+    </chapter>
+
+<chapter xml:id="next_things">
+<title>Taking Things Further</title>
+
+<paragraphs><title>Custom CSS</title>
+<p>
+  At this point, you may have noticed that the print-preview output looks different than the webpage version.
+There are no boxes around definitions or examples, there is a lack of color, and the warnings are highlighted in a strange manner.
+</p>
+
+<p>
+If you know a little bit of CSS, you <em>can</em> modify this with a custom file to your liking.
+I have done this for my course.
+However, I don't exactly encourage you do it (at least right off).
+Especially in regards to the page break algorithm, there are many things that adding custom CSS can disrupt.
+If you have an idea of what you want, please let me know and I would be happy to help. 
+</p>
+</paragraphs>
+
+<paragraphs><title>Custom XSL</title>
+<p>
+    Even more complicated than CSS are changes to the XSL. In a nutshell, this allows you to patch some templates in the native <pretext/> code.
+For example, one thing that I have done for my course is remove the section enumeration in the table of contents to display worksheets as <q>Worksheet 1</q> instead of <q>Section 2.1: Worksheet 1:</q>.
+Not to be hypocritical, but this takes a great deal of care and should be done only after you have a lot of experience with <pretext/>!
+</p>
+</paragraphs> 
+
+</chapter> 
+
 
     <chapter xml:id="resources">
       <title>Resources</title>

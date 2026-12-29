@@ -13,6 +13,12 @@
     <p>
       <dl width="wide">
         <li>
+          <title>See examples of other courses</title>
+          <p>
+              There are many examples of other courses in the <url href="https://pretextbook.org/catalog.html">catalog</url> that you can view.
+          </p>
+        </li>
+        <li>
           <title>Get set up for the first time</title>
           <p>Use Geoff Cox's workshop <xref ref="bib_workshop"/>. It covers PreTeXt.Plus and Codespaces, and it has practice projects to work through.</p>
         </li>

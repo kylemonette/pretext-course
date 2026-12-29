@@ -37,11 +37,6 @@ To add a page, copy `source/notes/section-template.ptx` or `source/activities/ac
 | `pretext build worksheets-scorm` | A private package for each worksheet and mini-project (experimental) |
 | `pretext deploy -u` | Publishes the course site to GitHub Pages |
 
-There is also the start of a slide deck in `source/slides`. Build it with:
-
-```bash
-pretext build slides -i source/slides/slides.ptx
-```
 
 ---
 

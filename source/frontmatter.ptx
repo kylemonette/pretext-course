@@ -24,9 +24,28 @@
     <paragraphs>
         <title>Link to GitHub Repository</title>
         <p>
-            <url href="">Click Here</url> to access the entire GitHub repository that contains the source for this project.
+            <url href="https://github.com/kylemonette/pretext-course">Click Here</url> to access the entire GitHub repository that contains the source for this project.
         </p>
     </paragraphs> 
+
+
+<paragraphs><title>Disclaimer</title>
+<p>
+    This course <alert>is not</alert> a complete <pretext/> tutorial. In my opinion, there is no point in rehashing the beautiful <url href="https://pretextbook.org/doc/guide/html/guide-toc.html">pretext documentation guide</url> here. Rather, this course explains some nuances that I have learned while building my own course, and I hope it serves as a good launching point for you.
+</p>
+<p>
+    That being said, in my opinion, the best way to get started is to <em>dig into the code</em>, learn the structure, and play around. The GitHub link above gives you access to the code that generates this project you are reading now. There are many other templates of courses as well; see <xref ref="where_next" text="title"/>. You may be able to find the author's GitHub account (hint: it's pretty easy with the URL of the site!) and then find their source code (or ask if they can share tidbits if it's private).
+</p>
+</paragraphs> 
+
+
+<paragraphs><title>Notation</title>
+<p>
+    Throughout, I will refer to tags like <tag>p</tag> (which denote paragraphs) and attributes like <attr>component</attr>.
+    The <c>@</c> symbol is never typed. For example, <c>&lt;p component="ws1"&gt;</c> is one implementation of this.
+</p>
+</paragraphs> 
+
 
 
     <paragraphs>
@@ -98,6 +117,10 @@
       </p>
 
     </paragraphs>
+
+
+
+
 
 
     <paragraphs>
