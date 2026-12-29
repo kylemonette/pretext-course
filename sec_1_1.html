@@ -165,12 +165,11 @@ eBookConfig.runestone_version = '8.4.8';
 </ul>
 </li>
 <li class="toc-item toc-chapter">
-<div class="toc-title-box"><a href="semester.html" class="internal"><span class="title">Running the Semester</span></a></div>
-<ul id="ptx-toc-group-semester" class="structural toc-item-list">
-<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="semester-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
-<li class="toc-item toc-handout"><div class="toc-title-box"><a href="semester_handout.html" class="internal"><span class="title">Sharing and Updating Your Course</span></a></div></li>
-</ul>
+<div class="toc-title-box"><a href="semester.html" class="internal"><span class="title">Sharing and Updating Course</span></a></div>
+<ul id="ptx-toc-group-semester" class="structural toc-item-list"><li class="toc-item toc-handout"><div class="toc-title-box"><a href="semester_handout.html" class="internal"><span class="title">Sharing and Updating</span></a></div></li></ul>
 </li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="final_notes.html" class="internal"><span class="title">Random Bits of Advice</span></a></div></li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="next_things.html" class="internal"><span class="title">Taking Things Further</span></a></div></li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="resources.html" class="internal"><span class="title">Resources</span></a></div>
 <ul id="ptx-toc-group-resources" class="structural toc-item-list">
@@ -277,7 +276,7 @@ x - y \amp = 1.
 <div class="para" id="sec_1_1-2-5">
 <em class="emphasis">Exactly one, because the two lines cross at a single point.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section><section class="onepage" id="sec_1_1-3">
-<section class="paragraphs" id="sec_1_1-3-1"><h2 class="heading"><span class="title">The Lines That Matter.</span></h2>
+<section class="paragraphs" id="sec_1_1-3-1"><h2 class="heading"><span class="title">Components and Workspace.</span></h2>
 <div class="para" id="sec_1_1-3-1-2">The source of that example holds both versions at once. Each has a label, called a <code class="code-inline tex2jax_ignore">@component</code>:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="code-box"><pre class="program clipboardable"><code class="language-xml">&lt;example&gt;
@@ -294,52 +293,49 @@ x - y \amp = 1.
 </div>
 <div class="code-box"><pre class="program clipboardable"><code class="language-xml">&lt;version include="sec11_sol sec12_space ws1_sol"/&gt;
 </code></pre></div>
-<div class="para" id="sec_1_1-3-1-6">Anything with a label that is not on the list is left out of the site. Anything with no label always appears, so most of your writing needs no label at all. The question after the example uses the same idea with two ordinary paragraphs, which suits short answers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-1-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec_1_1-3-1-6">Anything with a label that is not on the list is left out of the site. Anything with no label always appears, so most of your writing needs no label at all.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-1-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: The Lines That Matter"><a tabindex="-1" href="#sec_1_1-3-1" title="Copy heading and permalink for Paragraphs: The Lines That Matter" aria-label="Copy heading and permalink for Paragraphs: The Lines That Matter">🔗</a></div>
+<div class="para" id="sec_1_1-3-1-7">If you don’t want to release an entire section at once, you can always use multiple components <code class="code-inline tex2jax_ignore">sec11a_sol</code>, <code class="code-inline tex2jax_ignore">sec11b_sol</code>, etc.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-1-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Components and Workspace"><a tabindex="-1" href="#sec_1_1-3-1" title="Copy heading and permalink for Paragraphs: Components and Workspace" aria-label="Copy heading and permalink for Paragraphs: Components and Workspace">🔗</a></div>
 </section>
-<section class="paragraphs" id="sec_1_1-3-2"><h2 class="heading"><span class="title">Names Worth Copying.</span></h2>
-<div class="para" id="sec_1_1-3-2-2">PreTeXt does not care what the labels are called. I use the section number, then <code class="code-inline tex2jax_ignore">_space</code> or <code class="code-inline tex2jax_ignore">_sol</code>. In week ten you can then read the list and know exactly what students see.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<section class="paragraphs" id="sec_1_1-3-2"><h2 class="heading"><span class="title">Try It.</span></h2>
+<div class="para" id="sec_1_1-3-2-2">In the version list, change <code class="code-inline tex2jax_ignore">sec11_sol</code> to <code class="code-inline tex2jax_ignore">sec11_space</code> and rebuild. The solutions on the first page disappear. Click the printer icon to see the blanks, then change the list back.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Names Worth Copying"><a tabindex="-1" href="#sec_1_1-3-2" title="Copy heading and permalink for Paragraphs: Names Worth Copying" aria-label="Copy heading and permalink for Paragraphs: Names Worth Copying">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Try It"><a tabindex="-1" href="#sec_1_1-3-2" title="Copy heading and permalink for Paragraphs: Try It" aria-label="Copy heading and permalink for Paragraphs: Try It">🔗</a></div>
 </section>
-<section class="paragraphs" id="sec_1_1-3-3"><h2 class="heading"><span class="title">Try It.</span></h2>
-<div class="para" id="sec_1_1-3-3-2">In the version list, change <code class="code-inline tex2jax_ignore">sec11_sol</code> to <code class="code-inline tex2jax_ignore">sec11_space</code> and rebuild. The solutions on the first page disappear. Click the printer icon to see the blanks, then change the list back.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<section class="paragraphs" id="sec_1_1-3-3"><h2 class="heading"><span class="title">What Usually Goes Wrong.</span></h2>
+<div class="para logical" id="sec_1_1-3-3-2">
+<ul class="disc" id="sec_1_1-3-3-2-1">
+<li id="sec_1_1-3-3-2-1-1">
+<div class="para" id="sec_1_1-3-3-2-1-1-1">
+<em class="alert">Both versions show at once.</em> Both labels are on the list, or the <code class="code-inline tex2jax_ignore">&lt;version&gt;</code> line is missing. With no list, everything is shown.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-3-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Try It"><a tabindex="-1" href="#sec_1_1-3-3" title="Copy heading and permalink for Paragraphs: Try It" aria-label="Copy heading and permalink for Paragraphs: Try It">🔗</a></div>
-</section>
-<section class="paragraphs" id="sec_1_1-3-4"><h2 class="heading"><span class="title">What Usually Goes Wrong.</span></h2>
-<div class="para logical" id="sec_1_1-3-4-2">
-<ul class="disc" id="sec_1_1-3-4-2-1">
-<li id="sec_1_1-3-4-2-1-1">
-<div class="para" id="sec_1_1-3-4-2-1-1-1">
-<em class="alert">Both versions show at once.</em> Both labels are on the list, or the <code class="code-inline tex2jax_ignore">&lt;version&gt;</code> line is missing. With no list, everything is shown.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-4-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec_1_1-3-4-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec_1_1-3-3-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="sec_1_1-3-4-2-1-2">
-<div class="para" id="sec_1_1-3-4-2-1-2-1">
-<em class="alert">Neither version shows.</em> A label is misspelled in one of the two files. There is no warning for this.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-4-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="sec_1_1-3-3-2-1-2">
+<div class="para" id="sec_1_1-3-3-2-1-2-1">
+<em class="alert">Neither version shows.</em> A label is misspelled in one of the two files. There is no warning for this.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-3-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec_1_1-3-4-2-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec_1_1-3-3-2-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="sec_1_1-3-4-2-1-3">
-<div class="para" id="sec_1_1-3-4-2-1-3-1">
-<em class="alert">A link stops working.</em> An <code class="code-inline tex2jax_ignore">&lt;xref&gt;</code> points at something that is currently hidden. Link to the example, not to its solution.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-4-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="sec_1_1-3-3-2-1-3">
+<div class="para" id="sec_1_1-3-3-2-1-3-1">
+<em class="alert">A link stops working.</em> An <code class="code-inline tex2jax_ignore">&lt;xref&gt;</code> points at something that is currently hidden. Link to the example, not to its solution.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-3-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec_1_1-3-4-2-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec_1_1-3-3-2-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="sec_1_1-3-4-2-1-4">
-<div class="para" id="sec_1_1-3-4-2-1-4-1">
-<em class="alert">A curious student finds the solutions.</em> Hidden solutions are not on the website, but they are still in your source files. If those are in a public GitHub repository, anyone can read them.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-4-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="sec_1_1-3-3-2-1-4">
+<div class="para" id="sec_1_1-3-3-2-1-4-1">
+<em class="alert">A curious student finds the solutions.</em> Hidden solutions are not on the website, but they are still in your source files. If those are in a public GitHub repository, anyone can read them.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-3-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec_1_1-3-4-2-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec_1_1-3-3-2-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
 <div class="para">The full rules are in the PreTeXt Guide <a href="references.html#bib_versions" class="xref" data-knowl="./knowl/xref/bib_versions.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 5: The PreTeXt Guide: Versions">[5]</a>.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_1_1-3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: What Usually Goes Wrong"><a tabindex="-1" href="#sec_1_1-3-4" title="Copy heading and permalink for Paragraphs: What Usually Goes Wrong" aria-label="Copy heading and permalink for Paragraphs: What Usually Goes Wrong">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: What Usually Goes Wrong"><a tabindex="-1" href="#sec_1_1-3-3" title="Copy heading and permalink for Paragraphs: What Usually Goes Wrong" aria-label="Copy heading and permalink for Paragraphs: What Usually Goes Wrong">🔗</a></div>
 </section></section><div class="autopermalink" aria-hidden="true" data-description="Handout: Section 1.1: Linear Systems (After Class)"><a tabindex="-1" href="#sec_1_1" title="Copy heading and permalink for Handout: Section 1.1: Linear Systems (After Class)" aria-label="Copy heading and permalink for Handout: Section 1.1: Linear Systems (After Class)">🔗</a></div>
 </section>
 </div>

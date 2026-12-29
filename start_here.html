@@ -165,12 +165,11 @@ eBookConfig.runestone_version = '8.4.8';
 </ul>
 </li>
 <li class="toc-item toc-chapter">
-<div class="toc-title-box"><a href="semester.html" class="internal"><span class="title">Running the Semester</span></a></div>
-<ul id="ptx-toc-group-semester" class="structural toc-item-list">
-<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="semester-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
-<li class="toc-item toc-handout"><div class="toc-title-box"><a href="semester_handout.html" class="internal"><span class="title">Sharing and Updating Your Course</span></a></div></li>
-</ul>
+<div class="toc-title-box"><a href="semester.html" class="internal"><span class="title">Sharing and Updating Course</span></a></div>
+<ul id="ptx-toc-group-semester" class="structural toc-item-list"><li class="toc-item toc-handout"><div class="toc-title-box"><a href="semester_handout.html" class="internal"><span class="title">Sharing and Updating</span></a></div></li></ul>
 </li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="final_notes.html" class="internal"><span class="title">Random Bits of Advice</span></a></div></li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="next_things.html" class="internal"><span class="title">Taking Things Further</span></a></div></li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="resources.html" class="internal"><span class="title">Resources</span></a></div>
 <ul id="ptx-toc-group-resources" class="structural toc-item-list">
@@ -188,34 +187,46 @@ eBookConfig.runestone_version = '8.4.8';
 </div>
 <section class="paragraphs" id="start_here-3"><h2 class="heading"><span class="title">Link to GitHub Repository.</span></h2>
 <div class="para" id="start_here-3-2">
-<a class="external" href="" target="_blank">Click Here</a> to access the entire GitHub repository that contains the source for this project.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<a class="external" href="https://github.com/kylemonette/pretext-course" target="_blank">Click Here</a> to access the entire GitHub repository that contains the source for this project.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Link to GitHub Repository"><a tabindex="-1" href="#start_here-3" title="Copy heading and permalink for Paragraphs: Link to GitHub Repository" aria-label="Copy heading and permalink for Paragraphs: Link to GitHub Repository">🔗</a></div>
 </section>
-<section class="paragraphs" id="start_here-4"><h2 class="heading"><span class="title">How to Use It.</span></h2>
-<div class="para logical" id="start_here-4-2">
-<ol class="decimal" id="start_here-4-2-1">
-<li id="start_here-4-2-1-1">
-<div class="para" id="start_here-4-2-1-1-1">Open a page in your browser and its source file in your editor, side by side. Or, use the “live preview” in VS-Code (details later).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-4-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<section class="paragraphs" id="start_here-4"><h2 class="heading"><span class="title">Disclaimer.</span></h2>
+<div class="para" id="start_here-4-2">This course <em class="alert">is not</em> a complete PreTeXt tutorial. In my opinion, there is no point in rehashing the beautiful <a class="external" href="https://pretextbook.org/doc/guide/html/guide-toc.html" target="_blank">pretext documentation guide</a> here. Rather, this course explains some nuances that I have learned while building my own course, and I hope it serves as a good launching point for you.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#start_here-4-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+<div class="para" id="start_here-4-3">That being said, in my opinion, the best way to get started is to <em class="emphasis">dig into the code</em>, learn the structure, and play around. The GitHub link above gives you access to the code that generates this project you are reading now. There are many other templates of courses as well; see <a href="where_next.html" class="internal" title="Section: Where to Go Next">Where to Go Next</a>. You may be able to find the author’s GitHub account (hint: it’s pretty easy with the URL of the site!) and then find their source code (or ask if they can share tidbits if it’s private).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Disclaimer"><a tabindex="-1" href="#start_here-4" title="Copy heading and permalink for Paragraphs: Disclaimer" aria-label="Copy heading and permalink for Paragraphs: Disclaimer">🔗</a></div>
+</section>
+<section class="paragraphs" id="start_here-5"><h2 class="heading"><span class="title">Notation.</span></h2>
+<div class="para" id="start_here-5-2">Throughout, I will refer to tags like <code class="code-inline tex2jax_ignore">&lt;p&gt;</code> (which denote paragraphs) and attributes like <code class="code-inline tex2jax_ignore">@component</code>. The <code class="code-inline tex2jax_ignore">@</code> symbol is never typed. For example, <code class="code-inline tex2jax_ignore">&lt;p component="ws1"&gt;</code> is one implementation of this.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Notation"><a tabindex="-1" href="#start_here-5" title="Copy heading and permalink for Paragraphs: Notation" aria-label="Copy heading and permalink for Paragraphs: Notation">🔗</a></div>
+</section>
+<section class="paragraphs" id="start_here-6"><h2 class="heading"><span class="title">How to Use It.</span></h2>
+<div class="para logical" id="start_here-6-2">
+<ol class="decimal" id="start_here-6-2-1">
+<li id="start_here-6-2-1-1">
+<div class="para" id="start_here-6-2-1-1-1">Open a page in your browser and its source file in your editor, side by side. Or, use the “live preview” in VS-Code (details later).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-6-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#start_here-6-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
 </li>
-<li id="start_here-4-2-1-2">
-<div class="para" id="start_here-4-2-1-2-1">Try doing the tasks on each page, then rebuild and look again.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-4-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="start_here-6-2-1-2">
+<div class="para" id="start_here-6-2-1-2-1">Try doing the tasks on each page, then rebuild and look again.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-6-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#start_here-4-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#start_here-6-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
 </li>
-<li id="start_here-4-2-1-3">
-<div class="para" id="start_here-4-2-1-3-1">Feel free to use some pages here as a template or a resource to begin creating your own course.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-4-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="start_here-6-2-1-3">
+<div class="para" id="start_here-6-2-1-3-1">Feel free to use some pages here as a template or a resource to begin creating your own course.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-6-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#start_here-4-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#start_here-6-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-6-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: How to Use It"><a tabindex="-1" href="#start_here-4" title="Copy heading and permalink for Paragraphs: How to Use It" aria-label="Copy heading and permalink for Paragraphs: How to Use It">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: How to Use It"><a tabindex="-1" href="#start_here-6" title="Copy heading and permalink for Paragraphs: How to Use It" aria-label="Copy heading and permalink for Paragraphs: How to Use It">🔗</a></div>
 </section>
-<section class="paragraphs" id="start_here-5"><h2 class="heading"><span class="title">Choose Where to Work.</span></h2>
+<section class="paragraphs" id="start_here-7"><h2 class="heading"><span class="title">Choose Where to Work.</span></h2>
 <div class="tabular-box natural-width"><table class="tabular">
 <tr class="header-horizontal">
 <th scope="col" class="l m b1 r0 l0 t1 lines">Option</th>
@@ -224,85 +235,85 @@ eBookConfig.runestone_version = '8.4.8';
 </tr>
 <tr>
 <th scope="row" class="l m b1 r0 l0 t0" style="max-width:120px;">
-<div class="para" id="start_here-5-2-5-1-1">
-<a class="external" href="https://pretext.plus" target="_blank">PreTeXt.Plus</a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-2-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-2-5-1-1">
+<a class="external" href="https://pretext.plus" target="_blank">PreTeXt.Plus</a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-2-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </th>
 <td class="l m b1 r0 l0 t0" style="max-width:240px;">
-<div class="para" id="start_here-5-2-5-2-1">A browser and an account. Nothing to install.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-2-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-2-5-2-1">A browser and an account. Nothing to install.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-2-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </td>
 <td class="l m b1 r0 l0 t0" style="max-width:240px;">
-<div class="para" id="start_here-5-2-5-3-1">Trying PreTeXt today, or writing one document.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-2-5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-2-5-3-1">Trying PreTeXt today, or writing one document.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-2-5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </td>
 </tr>
 <tr>
 <th scope="row" class="l m b1 r0 l0 t0" style="max-width:120px;">
-<div class="para" id="start_here-5-2-6-1-1">GitHub Codespaces<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-2-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-2-6-1-1">GitHub Codespaces<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-2-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </th>
 <td class="l m b1 r0 l0 t0" style="max-width:240px;">
-<div class="para" id="start_here-5-2-6-2-1">A browser and a GitHub account.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-2-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-2-6-2-1">A browser and a GitHub account.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-2-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </td>
 <td class="l m b1 r0 l0 t0" style="max-width:240px;">
-<div class="para" id="start_here-5-2-6-3-1">A full course like this one, without installing anything.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-2-6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-2-6-3-1">A full course like this one, without installing anything.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-2-6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </td>
 </tr>
 <tr>
 <th scope="row" class="l m b1 r0 l0 t0" style="max-width:120px;">
-<div class="para" id="start_here-5-2-7-1-1">Your own computer<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-2-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-2-7-1-1">Your own computer<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-2-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </th>
 <td class="l m b1 r0 l0 t0" style="max-width:240px;">
-<div class="para" id="start_here-5-2-7-2-1">VS Code, the PreTeXt-tools extension, and the PreTeXt command-line tool.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-2-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-2-7-2-1">VS Code, the PreTeXt-tools extension, and the PreTeXt command-line tool.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-2-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </td>
 <td class="l m b1 r0 l0 t0" style="max-width:240px;">
-<div class="para" id="start_here-5-2-7-3-1">A full course you will edit very often. This is what I use.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-2-7-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-2-7-3-1">A full course you will edit very often. This is what I use.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-2-7-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </td>
 </tr>
 </table></div>
-<div class="para" id="start_here-5-3">It is my understanding that students and faculty can get GitHub Pro for free. This allows you to have more storage in codespaces and increases your “actions” quota that is necessary for building PreTeXt documents, no matter the medium used. Nevertheless, you <em class="emphasis">can</em> do all the above for free.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-3">It is my understanding that students and faculty can get GitHub Pro for free. This allows you to have more storage in codespaces and increases your “actions” quota that is necessary for building PreTeXt documents, no matter the medium used. Nevertheless, you <em class="emphasis">can</em> do all the above for free.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="start_here-5-4">
-<em class="alert">NOTE WELL:</em> When you deploy your course to a webpage, it is publicly accessible, though not searchable on the internet, so most likely the only people that find it are those with a direct link. However, you can <em class="alert">ONLY</em> set your GitHub repository to private and have a public webpage with a GitHub Pro account. That is, with only a free GitHub plan, your repository must be publicly available!! Unless you pay for Pro, DO NOT put anything in your repository that you want to keep private! This point alone might convince you that getting Pro is worth it!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-4">
+<em class="alert">NOTE WELL:</em> When you deploy your course to a webpage, it is publicly accessible, though not searchable on the internet, so most likely the only people that find it are those with a direct link. However, you can <em class="alert">ONLY</em> set your GitHub repository to private and have a public webpage with a GitHub Pro account. That is, with only a free GitHub plan, your repository must be publicly available!! Unless you pay for Pro, DO NOT put anything in your repository that you want to keep private! This point alone might convince you that getting Pro is worth it!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="start_here-5-5">
-<em class="alert">Caution:</em> As previously mentioned, “compiling” documents does use your “action” credits on GitHub. Unlike <span class="latex-logo">L<span class="A">a</span>T<span class="E">e</span>X</span>, I recommend you do not build (and <em class="emphasis">especially</em> deploy) documents that frequently because it will quickly consume your usage. A remedy is to use the live-preview feature from the CLI in VS-Code.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-5">
+<em class="alert">Caution:</em> As previously mentioned, “compiling” documents does use your “action” credits on GitHub. Unlike <span class="latex-logo">L<span class="A">a</span>T<span class="E">e</span>X</span>, I recommend you do not build (and <em class="emphasis">especially</em> deploy) documents that frequently because it will quickly consume your usage. A remedy is to use the live-preview feature from the CLI in VS-Code.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="start_here-5-6">I will not repeat the setup steps, because Geoff Cox has already written them well. For PreTeXt.Plus, follow the self-paced tutorial in that workshop <a href="references.html#bib_workshop" class="xref" data-knowl="./knowl/xref/bib_workshop.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 2: MAA 2026 PreTeXt Workshop">[2]</a>. For Codespaces or your own computer, follow its <a class="external" href="https://geoff-cox.github.io/maa26-pretext-workshop/hub/chp-codespace-guide.html" target="_blank">Level-Up Guide</a>. This sample course has many files and its own settings, so use one of those last two for it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-5-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="start_here-7-6">I will not repeat the setup steps, because Geoff Cox has already written them well. For PreTeXt.Plus, follow the self-paced tutorial in that workshop <a href="references.html#bib_workshop" class="xref" data-knowl="./knowl/xref/bib_workshop.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 2: MAA 2026 PreTeXt Workshop">[2]</a>. For Codespaces or your own computer, follow its <a class="external" href="https://geoff-cox.github.io/maa26-pretext-workshop/hub/chp-codespace-guide.html" target="_blank">Level-Up Guide</a>. This sample course has many files and its own settings, so use one of those last two for it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-7-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Choose Where to Work"><a tabindex="-1" href="#start_here-5" title="Copy heading and permalink for Paragraphs: Choose Where to Work" aria-label="Copy heading and permalink for Paragraphs: Choose Where to Work">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Choose Where to Work"><a tabindex="-1" href="#start_here-7" title="Copy heading and permalink for Paragraphs: Choose Where to Work" aria-label="Copy heading and permalink for Paragraphs: Choose Where to Work">🔗</a></div>
 </section>
-<section class="paragraphs" id="start_here-6"><h2 class="heading"><span class="title">Three Things to Try First.</span></h2>
-<div class="para logical" id="start_here-6-2">
-<ol class="decimal" id="start_here-6-2-1">
-<li id="start_here-6-2-1-1">
-<div class="para" id="start_here-6-2-1-1-1">Open <code class="code-inline tex2jax_ignore">source/main.ptx</code> and change the title of the book.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-6-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<section class="paragraphs" id="start_here-8"><h2 class="heading"><span class="title">Three Things to Try First.</span></h2>
+<div class="para logical" id="start_here-8-2">
+<ol class="decimal" id="start_here-8-2-1">
+<li id="start_here-8-2-1-1">
+<div class="para" id="start_here-8-2-1-1-1">Open <code class="code-inline tex2jax_ignore">source/main.ptx</code> and change the title of the book.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-8-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#start_here-6-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#start_here-8-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
 </li>
-<li id="start_here-6-2-1-2">
-<div class="para" id="start_here-6-2-1-2-1">In a terminal, build the site and open it:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-6-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="start_here-8-2-1-2">
+<div class="para" id="start_here-8-2-1-2-1">In a terminal, build the site and open it:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-8-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="code-box"><pre class="console clipboardable"><span class="prompt unselectable">$ </span><b>pretext build course
 </b><span class="prompt unselectable">$ </span><b>pretext view course
 </b></pre></div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#start_here-6-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#start_here-8-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
 </li>
-<li id="start_here-6-2-1-3">
-<div class="para" id="start_here-6-2-1-3-1">Look at <a href="sec_1_2.html" class="internal" title="Handout: Section 1.2: Graphs and Matrices (Before Class)">Section 1.2: Graphs and Matrices (Before Class)</a>, which is full of blanks. Then open <code class="code-inline tex2jax_ignore">publication/publication.ptx</code>, change <code class="code-inline tex2jax_ignore">sec12_space</code> to <code class="code-inline tex2jax_ignore">sec12_sol</code>, and build again. The blanks are now solutions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-6-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="start_here-8-2-1-3">
+<div class="para" id="start_here-8-2-1-3-1">Look at <a href="sec_1_2.html" class="internal" title="Handout: Section 1.2: Graphs and Matrices (Before Class)">Section 1.2: Graphs and Matrices (Before Class)</a>, which is full of blanks. Then open <code class="code-inline tex2jax_ignore">publication/publication.ptx</code>, change <code class="code-inline tex2jax_ignore">sec12_space</code> to <code class="code-inline tex2jax_ignore">sec12_sol</code>, and build again. The blanks are now solutions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-8-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#start_here-6-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#start_here-8-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-6-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#start_here-8-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Three Things to Try First"><a tabindex="-1" href="#start_here-6" title="Copy heading and permalink for Paragraphs: Three Things to Try First" aria-label="Copy heading and permalink for Paragraphs: Three Things to Try First">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Three Things to Try First"><a tabindex="-1" href="#start_here-8" title="Copy heading and permalink for Paragraphs: Three Things to Try First" aria-label="Copy heading and permalink for Paragraphs: Three Things to Try First">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Preface: Start Here"><a tabindex="-1" href="#start_here" title="Copy heading and permalink for Preface: Start Here" aria-label="Copy heading and permalink for Preface: Start Here">🔗</a></div>
 </section>
 </div>
