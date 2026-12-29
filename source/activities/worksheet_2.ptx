@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ws2_sol is NOT in the version list, so these solutions are hidden. -->
+<worksheet xml:id="worksheet_2">
+  <title>Worksheet 2: Parts, Pictures, and Solutions Later</title>
+
+  <page>
+    <exercise>
+      <introduction>
+        <sidebyside widths="45% 50%" valign="middle">
+          <image>
+            <shortdescription>Two lines that cross at the point (1, 2). One has slope 1 and the other has slope negative 1.</shortdescription>
+            <latex-image label="worksheet_2_graph">
+              \begin{tikzpicture}
+                \begin{axis}[courseaxes, grid=both]
+                  \addplot[blue, very thick, domain=-1:5] {3 - x};
+                  \addplot[red, very thick, dashed, domain=-1:3] {x + 1};
+                  \addplot[only marks, mark=*] coordinates {(1, 2)};
+                \end{axis}
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+          <p>
+            The graph shows a system of two linear equations.
+            The solid line is <m>x + y = 3</m>.
+          </p>
+        </sidebyside>
+      </introduction>
+
+      <task workspace="0.5in">
+        <statement>
+          <p>
+            Use the graph to find the solution.
+          </p>
+        </statement>
+        <solution component="ws2_sol">
+          <p>
+            The lines cross at <m>(1, 2)</m>.
+          </p>
+        </solution>
+      </task>
+
+      <task workspace="1.5in">
+        <statement>
+          <p>
+            Find an equation for the dashed line.
+          </p>
+        </statement>
+        <solution component="ws2_sol">
+          <p>
+            It has slope <m>1</m> and crosses the <m>y</m>-axis at <m>1</m>, so <m>y = x + 1</m>, or <m>-x + y = 1</m>.
+          </p>
+        </solution>
+      </task>
+    </exercise>
+
+    <exercise>
+      <introduction>
+        <p>
+          Let <m>h</m> be a real number, and consider the system
+          <md>
+            <mrow>x + 2y \amp = 4</mrow>
+            <mrow>3x + hy \amp = 12.</mrow>
+          </md>
+        </p>
+      </introduction>
+
+      <task workspace="1in">
+        <statement>
+          <p>
+            How many solutions are there when <m>h = 6</m>?
+          </p>
+        </statement>
+        <solution component="ws2_sol">
+          <p>
+            Infinitely many. The second equation is three times the first, so both describe the same line.
+          </p>
+        </solution>
+      </task>
+
+      <task workspace="1.5in">
+        <statement>
+          <p>
+            Find the solution when <m>h \neq 6</m>.
+          </p>
+        </statement>
+        <solution component="ws2_sol">
+          <p>
+            Subtracting three times the first equation from the second gives <m>(h - 6)y = 0</m>.
+            Since <m>h \neq 6</m>, we get <m>y = 0</m> and <m>x = 4</m>.
+          </p>
+        </solution>
+      </task>
+    </exercise>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>Questions with Parts</title>
+      <p>
+        Each part is a <tag>task</tag> with its own <attr>workspace</attr> and its own solution.
+        Whatever the parts share goes first, in an <tag>introduction</tag>.
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<exercise>
+  <introduction><p> Consider the system ... </p></introduction>
+  <task workspace="1in">
+    <statement><p> How many solutions ... </p></statement>
+    <solution component="ws2_sol"><p> Infinitely many ... </p></solution>
+  </task>
+  <task workspace="1.5in"> ... </task>
+</exercise>
+]]></code>
+      </program>
+      <p>
+        Do not type (a) or (b), because <pretext/> adds the letters.
+        A <tag>task</tag> may hold more <tag>task</tag>s if a part has parts of its own.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>A Picture Beside a Question</title>
+      <p>
+        The first exercise puts its graph and its text in a <tag>sidebyside</tag>, inside the <tag>introduction</tag>.
+        This saves a third of a page or so, which is often the difference between one sheet and two.
+      </p>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>Releasing Solutions Later</title>
+      <p>
+        The solutions to this worksheet are written, but you cannot see them on the site.
+        Write them when you write the questions, and release them when you are ready.
+        There are four ways to hold something back:
+      </p>
+      <tabular top="minor" bottom="minor">
+        <col width="42%"/>
+        <col width="58%"/>
+        <row header="yes" bottom="minor">
+          <cell>To hide</cell>
+          <cell>Do this</cell>
+        </row>
+        <row>
+          <cell><p>Solutions to one worksheet</p></cell>
+          <cell><p>Label them <c>component="ws2_sol"</c>, and leave <c>ws2_sol</c> off the version list. This is what I use.</p></cell>
+        </row>
+        <row>
+          <cell><p>Solutions to every worksheet at once</p></cell>
+          <cell><p>Set <c>solution="no"</c> on <tag>exercise-worksheet</tag> in the publication file.</p></cell>
+        </row>
+        <row>
+          <cell><p>A whole page of the site</p></cell>
+          <cell><p>Comment out its <tag>xi:include</tag> line in <c>source/main.ptx</c>.</p></cell>
+        </row>
+        <row>
+          <cell><p>Solutions on one printed copy</p></cell>
+          <cell><p>Use the checkboxes in the print view. This changes only what you print. Students can still open the solutions on the site.</p></cell>
+        </row>
+      </tabular>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Try It</title>
+      <p>
+        <ol>
+          <li><p>Add <c>ws2_sol</c> to the version list, rebuild, and find the solutions on the first page.</p></li>
+          <li><p>Add a third <tag>task</tag> to the second exercise, with a solution. Give the solution the same label as the others.</p></li>
+        </ol>
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>What Usually Goes Wrong</title>
+      <p>
+        <ul>
+          <li><p><alert>One solution shows before the rest.</alert> It has no <attr>component</attr>, so nothing is hiding it. Check this before every release.</p></li>
+          <li><p><alert>There is far too much room.</alert> A <attr>workspace</attr> on an <tag>exercise</tag> is given to <em>every</em> part that does not set its own. Put it on each <tag>task</tag> instead.</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+  </page>
+</worksheet>

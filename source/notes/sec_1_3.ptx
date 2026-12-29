@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<handout xml:id="sec_1_3">
+  <title>Section 1.3: Images and Interactives</title>
+
+  <page>
+    <p>
+      There are three ways to put a picture in your notes: use a file you have, draw it with TikZ, or make it interactive.
+      Pick the simplest one that does the job.
+    </p>
+
+    <paragraphs>
+      <title>A Picture You Already Have</title>
+      <p>
+        Put the file in <c>assets/images</c>, then name it in an <tag>image</tag>.
+        A <tag>figure</tag> adds a caption, and gives you something to link to.
+      </p>
+      <figure xml:id="fig_surface">
+        <caption>The surface <m>z = x^2 - y^2</m></caption>
+        <image source="images/surface.png" width="50%">
+          <shortdescription>A saddle-shaped surface that rises along the x-axis and falls along the y-axis.</shortdescription>
+        </image>
+      </figure>
+      <program language="xml">
+        <code><![CDATA[
+<figure xml:id="fig_surface">
+  <caption>The surface <m>z = x^2 - y^2</m></caption>
+  <image source="images/surface.png" width="50%">
+    <shortdescription>A saddle-shaped surface that rises ... </shortdescription>
+  </image>
+</figure>
+]]></code>
+      </program>
+      <p>
+        The path starts inside <c>assets</c>, so do not write <c>assets/</c> in it.
+        The <tag>shortdescription</tag> is read aloud to students who cannot see the picture.
+        Say what a student should notice, in a sentence or so.
+      </p>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>A Picture You Draw with TikZ</title>
+      <p>
+        Your TikZ code pastes in nearly unchanged.
+        To put pictures next to each other, or next to text, wrap them in <tag>sidebyside</tag>.
+      </p>
+      <sidebyside widths="45% 45%" margins="auto" valign="middle">
+        <image>
+          <shortdescription>Two parallel lines that never meet.</shortdescription>
+          <latex-image label="parallel_lines">
+            \begin{tikzpicture}
+              \begin{axis}[courseaxes]
+                \addplot[blue, very thick, domain=-1:5] {3 - x};
+                \addplot[red, very thick, dashed, domain=-1:5] {1 - x};
+              \end{axis}
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+        <p>
+          The system <m>x + y = 3</m>, <m>x + y = 1</m> has no solution, because the lines are parallel.
+        </p>
+      </sidebyside>
+      <program language="xml">
+        <code><![CDATA[
+<sidebyside widths="45% 45%" valign="middle">
+  <image>
+    <shortdescription>Two parallel lines that never meet.</shortdescription>
+    <latex-image label="parallel_lines">
+      \begin{tikzpicture} ... \end{tikzpicture}
+    </latex-image>
+  </image>
+  <p>The system ... has no solution ... </p>
+</sidebyside>
+]]></code>
+      </program>
+      <p>
+        Packages and styles that every picture shares go in <c>source/docinfo.ptx</c>.
+        That is where <c>courseaxes</c>, the style behind each graph in this course, is defined.
+        In TikZ code, a bare <c>&lt;</c> or <c>&amp;</c> must be written <c>&amp;lt;</c> or <c>&amp;amp;</c>.
+      </p>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>An Interactive from GeoGebra</title>
+      <p>
+        If someone has already made what you need, borrow it.
+        Search the <url href="https://www.geogebra.org/materials">GeoGebra materials</url>, open one, and copy the code at the end of its address.
+        This one is used in the <pretext/> sample article <xref ref="bib_sample"/>.
+      </p>
+      <interactive xml:id="geogebra_example" label="geogebra_example" geogebra="KGn2d4Qd" width="70%" aspect="9:5">
+        <shortdescription>A GeoGebra applet that students can drag and change.</shortdescription>
+      </interactive>
+      <program language="xml">
+        <code><![CDATA[
+<!-- from https://www.geogebra.org/m/KGn2d4Qd -->
+<interactive label="geogebra_example" geogebra="KGn2d4Qd"
+             width="70%" aspect="9:5">
+  <shortdescription>A GeoGebra applet that ... </shortdescription>
+</interactive>
+]]></code>
+      </program>
+      <p>
+        Desmos works the same way, with <attr>desmos</attr> in place of <attr>geogebra</attr>.
+      </p>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>An Interactive You Write Yourself</title>
+      <p>
+        JSXGraph draws interactive graphs from a short JavaScript file <xref ref="bib_jsxgraph"/>.
+        Drag the slider to move the dashed line and watch the solution change.
+      </p>
+      <interactive xml:id="two_lines" label="two_lines" platform="jsxgraph" source="jsxgraph/two_lines.js" width="70%" aspect="1:1">
+        <shortdescription>The lines x plus y equals 3 and x minus y equals c, with a slider for c and the crossing point marked.</shortdescription>
+        <slate xml:id="two_lines_board" surface="jsxboard"/>
+      </interactive>
+      <program language="xml">
+        <code><![CDATA[
+<interactive label="two_lines" platform="jsxgraph"
+             source="jsxgraph/two_lines.js" width="70%" aspect="1:1">
+  <shortdescription>The lines x plus y equals 3 and ... </shortdescription>
+  <slate xml:id="two_lines_board" surface="jsxboard"/>
+</interactive>
+]]></code>
+      </program>
+      <p>
+        The code is in <c>assets/jsxgraph/two_lines.js</c>, with a comment on each step.
+        You do not need to know JavaScript to change it.
+      </p>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>What Happens on Paper</title>
+      <p>
+        Paper cannot move, so a printout shows a still picture of the interactive.
+        If you build to a PDF file, an image and a QR code is displayed with a link to the interactive. Note that this is not the same thing as clicking the printer icon at the top!
+        <pretext/> makes both while you build, but the QR code needs a <tag>baseurl</tag> in the publication file to know where your site is.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Try It</title>
+      <p>
+        In <c>two_lines.js</c>, change the first line from <m>x + y = 3</m> to <m>x + y = 4</m>.
+        You will need to change <c>3</c> to <c>4</c> in the line itself, in the point, and in the text.
+        Rebuild, and check that the point still sits where the lines cross.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>What Usually Goes Wrong</title>
+      <p>
+        <ul>
+          <li><p><alert>The JSXGraph box is empty.</alert> The name inside <c>initBoard</c> must match the <attr>xml:id</attr> of the <tag>slate</tag> exactly.</p></li>
+          <li><p><alert>The image is missing.</alert> Check the path, including capital letters. A name that works on your computer can fail on the web if the capitals differ.</p></li>
+          <li><p><alert>The interactive is blank when you open the file directly.</alert> Use <c>pretext view</c>, not a double-click on the HTML file.</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+  </page>
+</handout>

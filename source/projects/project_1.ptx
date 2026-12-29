@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- A mini-project is a long worksheet.  Each problem starts with a        -->
+<!-- "paragraphs" element, and its questions follow as exercises, on as     -->
+<!-- many pages as they need.  Add proj1_sol to the version list to release -->
+<!-- the solutions.                                                         -->
+<worksheet xml:id="project_1">
+  <title>Mini-Project 1: A Long Assignment</title>
+
+  <page>
+    <p>
+      A cover page answers the questions students would otherwise email you about.
+    </p>
+
+    <p>
+      <dl width="medium">
+        <li>
+          <title>Due Date</title>
+          <p>Day, time, and where to submit</p>
+        </li>
+        <li>
+          <title>What to Submit</title>
+          <p>One PDF of your written work, and one MATLAB file</p>
+        </li>
+        <li>
+          <title>Template File</title>
+          <p><dataurl source="matlab/problem2_YOUR_LAST_NAME.m">MATLAB template for Problem II</dataurl></p>
+        </li>
+        <li>
+          <title>Total Points</title>
+          <p>50</p>
+        </li>
+      </dl>
+    </p>
+
+    <paragraphs>
+      <title>Policies</title>
+      <p>
+        <ul>
+          <li><p>State your rules on collaboration, calculators, and AI tools here.</p></li>
+          <li><p>Say whether work must be handwritten, and whether it must be on these pages.</p></li>
+          <li><p>Name the sections the project covers, with links: <xref ref="sec_1_1" text="title"/> and <xref ref="sec_1_2" text="title"/>.</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>For You: How the Cover Page Works</title>
+      <p>
+        The facts at the top are a <tag>dl</tag>, as in <xref ref="syllabus" text="title"/>.
+        The template file is in <c>assets/matlab</c>, and one <tag>dataurl</tag> makes the download link:
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<dataurl source="matlab/problem2_YOUR_LAST_NAME.m">MATLAB template</dataurl>
+]]></code>
+      </program>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>Problem I: A Coffee Blend</title>
+      <p>
+        A shop sells one coffee for $8 per pound and another for $12 per pound.
+        It wants to mix them to make <m>3</m> pounds of a blend that is worth $10 per pound.
+        Let <m>x</m> be the number of pounds of the first coffee, and let <m>y</m> be the number of pounds of the second.
+      </p>
+    </paragraphs>
+
+    <exercise workspace="2in">
+      <statement>
+        <p>
+          Write a system of two linear equations for <m>x</m> and <m>y</m>.
+          Say what each equation means.
+        </p>
+      </statement>
+      <solution component="proj1_sol">
+        <p>
+          The weights give <m>x + y = 3</m>.
+          The blend is worth <m>3 \cdot 10 = 30</m> dollars, so the values give <m>8x + 12y = 30</m>.
+        </p>
+      </solution>
+    </exercise>
+
+    <exercise workspace="3in">
+      <statement>
+        <p>
+          Solve the system. How much of each coffee should the shop use?
+        </p>
+      </statement>
+      <solution component="proj1_sol">
+        <p>
+          Subtracting <m>8</m> times the first equation from the second gives <m>4y = 6</m>, so <m>y = 1.5</m> and <m>x = 1.5</m>.
+          The shop should use <m>1.5</m> pounds of each.
+        </p>
+      </solution>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise workspace="4in">
+      <statement>
+        <p>
+          The shop now wants <m>3</m> pounds of a blend worth <m>p</m> dollars per pound.
+          For which values of <m>p</m> is this possible?
+        </p>
+      </statement>
+      <solution component="proj1_sol">
+        <p>
+          The second equation becomes <m>8x + 12y = 3p</m>.
+          Solving gives <m>y = \frac{3p - 24}{4}</m> and <m>x = \frac{36 - 3p}{4}</m>.
+          Neither amount can be negative, so <m>8 \leq p \leq 12</m>.
+        </p>
+      </solution>
+    </exercise>
+
+    <paragraphs>
+      <title>For You: Problems That Run Over Several Pages</title>
+      <p>
+        Problem I started on the last page and ends here.
+        The story is in a <tag>paragraphs</tag> element, and each question after it is an <tag>exercise</tag> of its own:
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<page>
+  <paragraphs>
+    <title>Problem I: A Coffee Blend</title>
+    <p> A shop sells ... </p>
+  </paragraphs>
+  <exercise workspace="2in"> ... </exercise>
+  <exercise workspace="3in"> ... </exercise>
+</page>
+<page>
+  <exercise workspace="4in"> ... </exercise>
+</page>
+]]></code>
+      </program>
+      <p>
+        An <tag>exercise</tag> cannot start in one <tag>page</tag> and end in another.
+        That is why a long problem uses <tag>paragraphs</tag> and several exercises, instead of one exercise with many parts.
+        If you would rather let the browser choose the breaks, write <c>&lt;page pages="multiple"&gt;</c> and put the whole problem inside it.
+      </p>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>Problem II: A Parabola Through Three Points</title>
+      <p>
+        There is exactly one parabola <m>y = a + bx + cx^2</m> through the points <m>(1, 4)</m>, <m>(2, 3)</m>, and <m>(4, 13)</m>.
+        In this problem you will find it.
+      </p>
+      <image width="45%">
+        <shortdescription>The points (1, 4), (2, 3), and (4, 13) plotted on a pair of axes.</shortdescription>
+        <latex-image label="project_1_points">
+          \begin{tikzpicture}
+            \begin{axis}[axis lines=middle, xmin=-0.5, xmax=5, ymin=-1, ymax=15,
+                         xtick={1,2,3,4}, ytick={5,10}, xlabel={$x$}, ylabel={$y$},
+                         width=8cm, height=6cm]
+              \addplot[only marks, mark=*] coordinates {(1, 4) (2, 3) (4, 13)};
+              \node[above] at (axis cs:1,4) {$(1,4)$};
+              \node[below] at (axis cs:2,3) {$(2,3)$};
+              \node[left] at (axis cs:4,13) {$(4,13)$};
+            \end{axis}
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+    </paragraphs>
+
+    <exercise workspace="3in">
+      <statement>
+        <p>
+          Each point gives one linear equation in <m>a</m>, <m>b</m>, and <m>c</m>.
+          Write all three, and then write the augmented matrix.
+        </p>
+      </statement>
+      <solution component="proj1_sol">
+        <p>
+          <md>\mat{rrr|r} 1 \amp 1 \amp 1 \amp 4 \\ 1 \amp 2 \amp 4 \amp 3 \\ 1 \amp 4 \amp 16 \amp 13 \rix</md>
+        </p>
+      </solution>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise workspace="1.5in">
+      <title>MATLAB Part</title>
+      <statement>
+        <p>
+          Enter your system in the template file, solve it, and write the equation of the parabola here.
+        </p>
+      </statement>
+      <solution component="proj1_sol">
+        <p>
+          MATLAB returns <m>a = 9</m>, <m>b = -7</m>, and <m>c = 2</m>, so the parabola is <m>y = 9 - 7x + 2x^2</m>.
+        </p>
+      </solution>
+    </exercise>
+
+    <exercise workspace="1.5in">
+      <statement>
+        <p>
+          Check by hand that your parabola passes through all three points.
+        </p>
+      </statement>
+      <solution component="proj1_sol">
+        <p>
+          <md>
+            <mrow>9 - 7(1) + 2(1)^2 \amp = 4</mrow>
+            <mrow>9 - 7(2) + 2(2)^2 \amp = 3</mrow>
+            <mrow>9 - 7(4) + 2(4)^2 \amp = 13</mrow>
+          </md>
+        </p>
+      </solution>
+    </exercise>
+
+    <paragraphs>
+      <title>For You: Try It</title>
+      <p>
+        <ol>
+          <li><p>Add a Problem III: one <tag>paragraphs</tag> with a short story, then two exercises on separate pages.</p></li>
+          <li><p>Add <c>proj1_sol</c> to the version list and check every solution. Then take it off again.</p></li>
+        </ol>
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>For You: What Usually Goes Wrong</title>
+      <p>
+        <ul>
+          <li><p><alert>Exercises keep counting.</alert> They are numbered straight through the project and do not start over with each problem. Write <q>Exercise 4,</q> not <q>Problem II, number 1.</q></p></li>
+          <li><p><alert>A <tag>paragraphs</tag> inside a <tag>paragraphs</tag>.</alert> This is not allowed. Close the first before you open the second.</p></li>
+          <li><p><alert>The download link is broken.</alert> The path starts inside <c>assets</c>, just as it does for images.</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+  </page>
+</worksheet>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ws1_sol is in the version list, so these solutions have been released. -->
+<worksheet xml:id="worksheet_1">
+  <title>Worksheet 1: Your First Worksheet</title>
+
+  <page>
+    <assemblage>
+      <title>Instructions</title>
+      <p>
+        Work in groups of two or three.
+        Show your steps, and hand in one copy per person at the end of class.
+      </p>
+    </assemblage>
+
+    <exercise workspace="2.5in">
+      <statement>
+        <p>
+          Solve the linear system.
+          <md>
+            <mrow>2x + y \amp = 7</mrow>
+            <mrow>x - y \amp = 2</mrow>
+          </md>
+        </p>
+      </statement>
+      <solution component="ws1_sol">
+        <p>
+          Adding the equations gives <m>3x = 9</m>, so <m>x = 3</m> and <m>y = 1</m>.
+        </p>
+      </solution>
+    </exercise>
+
+    <exercise workspace="2in">
+      <statement>
+        <p>
+          Write a system of two equations that has no solution, and explain how you know.
+        </p>
+      </statement>
+      <solution component="ws1_sol">
+        <p>
+          One answer is <m>x + y = 1</m> and <m>x + y = 2</m>.
+          The same two numbers cannot add to both <m>1</m> and <m>2</m>.
+        </p>
+      </solution>
+    </exercise>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>The Lines That Matter</title>
+      <p>
+        The first page is what a student would get.
+        This page is for you.
+        A worksheet needs only three things:
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<worksheet xml:id="worksheet_1">
+  <title>Worksheet 1: Your First Worksheet</title>
+  <page>
+    <exercise workspace="2.5in">
+      <statement><p> The question </p></statement>
+      <solution component="ws1_sol"><p> The solution </p></solution>
+    </exercise>
+  </page>
+</worksheet>
+]]></code>
+      </program>
+      <p>
+        <ul>
+          <li><p><tag>page</tag> is one sheet of paper. You decide where each sheet ends.</p></li>
+          <li><p><attr>workspace</attr> is the room left under a question, in inches (<c>in</c>) or centimeters (<c>cm</c>).</p></li>
+          <li><p>There is no line here for a student's name. The publication file adds one to the top of every worksheet and handout:</p></li>
+        </ul>
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<worksheet margin="0.75in">
+  <first-page-header left="Linear Algebra" right="Name: ____________"/>
+  <running-header left="Linear Algebra"/>
+</worksheet>
+]]></code>
+      </program>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>Printing It</title>
+      <p>
+        You do not need a PDF from <latex/>.
+        Click the printer icon beside the title, and the browser lays out the pages.
+        I print from Chrome and tell students to do the same.
+        The options in that view let you:
+        <ul>
+          <li><p>switch between letter and A4 paper;</p></li>
+          <li><p>hide or show hints, answers, and solutions (answers and solutions start out hidden, so a released worksheet still prints blank);</p></li>
+          <li><p>turn the headers and footers on or off;</p></li>
+          <li><p>highlight the workspace, to check your spacing.</p></li>
+        </ul>
+        To make an answer key, show the solutions and print again.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Try It</title>
+      <p>
+        <ol>
+          <li><p>Change <q>Linear Algebra</q> in the publication file to the name of your course.</p></li>
+          <li><p>Add a third <tag>exercise</tag> to the first page, with <c>workspace="1in"</c>.</p></li>
+          <li><p>Open the print view and see whether everything still fits on one sheet.</p></li>
+        </ol>
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>What Usually Goes Wrong</title>
+      <p>
+        <ul>
+          <li><p><alert>VS Code marks an error near <tag>page</tag>.</alert> Once a worksheet has one <tag>page</tag>, everything must be inside a <tag>page</tag>. Only an <tag>introduction</tag>, before the first one, may stay outside.</p></li>
+          <li><p><alert>The workspace is missing.</alert> It appears only in print, not on the web page.</p></li>
+          <li><p><alert>The workspace is the wrong size.</alert> Check the units. If you write <c>4</c> instead of <c>4in</c>, <pretext/> uses two inches.</p></li>
+          <li><p><alert>The last question is squeezed.</alert> Add up the workspaces. Letter paper with these margins has <m>9.5</m> inches of height, and the questions need some of it.</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+  </page>
+</worksheet>

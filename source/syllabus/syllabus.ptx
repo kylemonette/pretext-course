@@ -1,86 +1,179 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="syllabus" xmlns:xi="http://www.w3.org/2001/XInclude">
+<!-- A syllabus is a handout: it reads as a web page and also prints. -->
+<handout xml:id="syllabus">
   <title>Syllabus</title>
 
-  <introduction>
+  <page>
     <p>
+      Replace each entry with your own.
+      A list with titles (<tag>dl</tag>) suits short facts, because students can scan it.
     </p>
-  </introduction>
-  <!-- Include chapters -->
-  <subsection xml:id="sec-course-info">
-    <title>Course Information</title>
 
     <p>
-      This is the syllabus for <term>course name (MATH xxx, section xxx)</term> for [term] 20xx.
-      It is a [n] credit course.
-      <!-- use a description list (dl) for short items -->
-      <dl>
+      <dl width="medium">
+        <li>
+          <title>Course</title>
+          <p>Introduction to Linear Algebra, MATH 000, Section 1</p>
+        </li>
         <li>
           <title>Instructor</title>
-
-          <p>
-            Prof. Lastname, Office Location, <url href="mailto:prof.lastname@example.edu">prof.lastname@example.edu</url>.
-          </p>
+          <p>Your Name, <email>you@example.edu</email></p>
         </li>
-
         <li>
-          <title>Student Hours</title>
-
-          <p>
-            TBD
-          </p>
+          <title>Office Hours</title>
+          <p>Days, times, and room. If these change often, link to a calendar instead of retyping them here.</p>
         </li>
-
         <li>
-          <title>Class meets</title>
-
-          <p>
-            course times and location.
-          </p>
+          <title>Class Meetings</title>
+          <p>Days, times, and room</p>
         </li>
-
         <li>
-          <title>Course Description</title>
-
-          <p>
-            course description from catalog
-          </p>
+          <title>Textbook</title>
+          <p><pubtitle>Title of the Textbook</pubtitle>, by its author</p>
         </li>
-
         <li>
-          <title>Prerequisite</title>
-
-          <p>
-            list of prerequisites
-          </p>
-        </li>
-
-        <li>
-          <title>Textbook and course materials</title>
-
-          <p>
-            <pubtitle>textbook name</pubtitle>
-            by textbook author.
-          </p>
+          <title>Course Site</title>
+          <p>The link you will give students. See <xref ref="semester_handout" text="title"/>.</p>
         </li>
       </dl>
     </p>
 
-  <!-- Use paragraphs to break apart subsections -->
     <paragraphs>
-      <title>Course Overview</title>
-
+      <title>Learning Outcomes</title>
       <p>
+        By the end of the course, students should be able to:
+        <ol>
+          <li><p>Write each outcome as a list item (<tag>li</tag>).</p></li>
+          <li><p>Start each one with a verb, such as <em>solve</em>, <em>compute</em>, or <em>explain</em>.</p></li>
+          <li><p>Let <pretext/> do the numbering, just as <c>enumerate</c> does.</p></li>
+        </ol>
       </p>
     </paragraphs>
-  </subsection>
 
-  <!-- Other subsections for larger dividers -->
-  <subsection xml:id="sec-assessments">
-    <title>Assessments and Grades</title>
+    <paragraphs>
+      <title>Grades</title>
+      <p>
+        A small table needs only <tag>tabular</tag>, <tag>row</tag>, and <tag>cell</tag>.
+        Mark the top row with <c>header="yes"</c> so that screen readers announce it as a heading.
+      </p>
 
-    <p>
-    </p>
-  </subsection>
-</section>
+      <p>
+          Tables are a bit of a beast! I recommend using <url href="https://pretextbook.org/doc/guide/html/topic-tabular.html">the Pretext Guide</url> and <url href="https://pretextbook.org/examples/sample-article/denver/section-table-calisthenics.html">sample article</url>.
+      </p>
+      <tabular top="minor" bottom="minor" halign="left">
+        <row header="yes" bottom="minor">
+          <cell>Category</cell>
+          <cell halign="right">Percent</cell>
+        </row>
+        <row>
+          <cell>Worksheets</cell>
+          <cell halign="right">20</cell>
+        </row>
+        <row>
+          <cell>Mini-projects</cell>
+          <cell halign="right">20</cell>
+        </row>
+        <row>
+          <cell>Two midterm exams</cell>
+          <cell halign="right">40</cell>
+        </row>
+        <row>
+          <cell>Final exam</cell>
+          <cell halign="right">20</cell>
+        </row>
+      </tabular>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>Policies</title>
+      <p>
+        Give each policy its own <tag>paragraphs</tag> element with a title, like this one.
+        It is a light heading with no number, much like <c>\paragraph</c> in <latex/>.
+        Most universities supply required wording for this part, and it pastes in as ordinary paragraphs.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Schedule</title>
+      <p>
+        A schedule is the best place to use links.
+        Each <tag>xref</tag> below points to another page of this course, and the link keeps working when you rename or move that page.
+      </p>
+      <tabular top="minor" bottom="minor">
+        <col width="15%"/>
+        <col width="45%"/>
+        <col width="40%"/>
+        <row header="yes" bottom="minor">
+          <cell>Week</cell>
+          <cell>Notes</cell>
+          <cell>Due</cell>
+        </row>
+        <row>
+          <cell><p>1</p></cell>
+          <cell><p><xref ref="sec_1_1" text="title"/></p></cell>
+          <cell><p><xref ref="worksheet_1" text="title"/></p></cell>
+        </row>
+        <row>
+          <cell><p>2</p></cell>
+          <cell><p><xref ref="sec_1_2" text="title"/></p></cell>
+          <cell><p><xref ref="worksheet_2" text="title"/></p></cell>
+        </row>
+        <row>
+          <cell><p>3</p></cell>
+          <cell><p><xref ref="sec_1_3" text="title"/></p></cell>
+          <cell><p><xref ref="project_1" text="title"/></p></cell>
+        </row>
+        <row>
+          <cell><p>4</p></cell>
+          <cell><p>Review</p></cell>
+          <cell><p><xref ref="exam1_review" text="title"/></p></cell>
+        </row>
+      </tabular>
+    </paragraphs>
+
+<assemblage>
+  <title>Using page breaks</title>
+<p>
+    This page is a <tag>handout</tag> with <tag>page</tag> tags that specify where pages should be broken. If you do not use them, pages are broken where the code thinks is best (similar to <latex/>).
+</p>
+
+<p>
+    Page breaks are hidden on the screen. Only when clicking the printer icon at the top do they become apparent.
+</p>
+
+<p>
+    You may have content that overflows a <tag>page</tag> boundary. In that case, again, the software will do its best. My <alert>strong</alert> recommendation is you <alert>USE</alert> page breaks and do not overflow them.
+</p>
+
+<p>
+    See more information <url href="https://pretextbook.org/doc/guide/html/topic-specialized-divisions.html#topic-worksheet">in the guide</url>.
+</p>
+</assemblage> 
+
+
+
+      <p>
+        To link to any page, give that page an <attr>xml:id</attr> and point an <tag>xref</tag> at it.
+        This is <c>\label</c> and <c>\ref</c> under different names:
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<worksheet xml:id="worksheet_1"> ... </worksheet>
+
+<xref ref="worksheet_1" text="title"/>
+]]></code>
+      </program>
+
+
+    <paragraphs>
+      <title>Try It</title>
+      <p>
+        Add a fifth week to the schedule that links to <c>semester_handout</c>.
+        Then misspell the name on purpose and build again, so that you recognize the message when it happens by accident.
+      </p>
+    </paragraphs>
+  </page>
+</handout>

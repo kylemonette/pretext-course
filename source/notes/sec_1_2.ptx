@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Before class: the version list has sec12_space.                      -->
+<!-- After class: change it to sec12_sol, and this whole page fills in.   -->
+<handout xml:id="sec_1_2">
+  <title>Section 1.2: Graphs and Matrices (Before Class)</title>
+
+  <page>
+    <p>
+      These are guided notes the way students see them <em>before</em> class.
+      On screen, a blank takes up no room, so the page may look unfinished.
+      Click the printer icon beside the title to see it the way students will hold it.
+    </p>
+
+    <example xml:id="ex_graph">
+      <title>Blank Axes That Become a Graph</title>
+      <statement>
+        <p>
+          Graph both equations, and label the point where the lines cross.
+          <md>
+            <mrow>x + y \amp = 3</mrow>
+            <mrow>x - y \amp = 1</mrow>
+          </md>
+        </p>
+
+        <!-- Before class: axes only. -->
+        <image component="sec12_space" width="55%">
+          <shortdescription>Blank coordinate axes, with x from negative 1 to 5 and y from negative 2 to 4.</shortdescription>
+          <latex-image label="graph_blank">
+            \begin{tikzpicture}
+              \begin{axis}[courseaxes, grid=both]
+              \end{axis}
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+
+        <!-- After class: the same axes, with the graph drawn. -->
+        <image component="sec12_sol" width="55%">
+          <shortdescription>The lines x plus y equals 3 and x minus y equals 1, crossing at the point (2, 1).</shortdescription>
+          <latex-image label="graph_finished">
+            \begin{tikzpicture}
+              \begin{axis}[courseaxes, grid=both]
+                \addplot[blue, very thick, domain=-1:5] {3 - x};
+                \addplot[red, very thick, dashed, domain=-1:5] {x - 1};
+                \addplot[only marks, mark=*] coordinates {(2, 1)};
+                \node[right=4pt] at (axis cs:2,1) {$(2,1)$};
+              \end{axis}
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </statement>
+    </example>
+  </page>
+
+  <page>
+    <example xml:id="ex_matrix">
+      <title>A Blank Inside a Sentence</title>
+      <statement>
+        <p>
+          Write the system from the last example as an augmented matrix.
+        </p>
+        <p component="sec12_space" workspace="1.25in"></p>
+        <p component="sec12_sol">
+          <md>\mat{rr|r} 1 \amp 1 \amp 3 \\ 1 \amp -1 \amp 1 \\ \rix</md>
+        </p>
+        <p component="sec12_space">
+          The numbers to the left of the bar are called the <fillin characters="15"/>.
+        </p>
+        <p component="sec12_sol">
+          The numbers to the left of the bar are called the <term>coefficients</term>.
+        </p>
+      </statement>
+    </example>
+
+    <paragraphs>
+      <title>Three Kinds of Blanks</title>
+      <p>
+        <dl width="medium">
+          <li>
+            <title>Open space</title>
+            <p>An empty paragraph with <attr>workspace</attr>.</p>
+          </li>
+          <li>
+            <title>A missing word</title>
+            <p><c>&lt;fillin characters="15"/&gt;</c> draws a line about fifteen characters long.</p>
+          </li>
+          <li>
+            <title>A picture to finish</title>
+            <p>Two <tag>image</tag> elements, one with each label. Copy the finished picture, then delete the curves from the copy.</p>
+          </li>
+        </dl>
+      </p>
+
+<warning>
+  <p>
+      <attr>workspace</attr> can ONLY take <c>in</c> or <c>cm</c> units. And, it is the <alert>MINIMUM</alert> amount allotted; it may render as more space than prescribed.
+      See <url href="https://pretextbook.org/doc/guide/html/topic-specialized-divisions.html#topic-worksheet">the guide</url> for more information.
+  </p>
+</warning> 
+
+      <p>
+        For the graph above, the two pictures look like this in the source:
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<image component="sec12_space" width="55%"> ... axes only ... </image>
+<image component="sec12_sol"   width="55%"> ... axes and lines ... </image>
+]]></code>
+      </program>
+      <p>
+        Keep the two widths equal, so the page does not shift when you release the solutions.
+      </p>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>Try It</title>
+      <p>
+        <ol>
+          <li><p>Open the print view and turn on <q>Highlight workspace.</q> The blanks are shaded, so you can judge their size without printing.</p></li>
+          <li><p>Change the <c>1.25in</c> above the matrix to <c>3in</c>, rebuild, and look again.</p></li>
+          <li><p>Release this section: change <c>sec12_space</c> to <c>sec12_sol</c> in the version list, and rebuild.</p></li>
+        </ol>
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>What Usually Goes Wrong</title>
+      <p>
+        <ul>
+          <li><p><alert>A page spills onto the next one.</alert> The blanks on one <tag>page</tag> add up to more than a sheet of paper. Shrink one, or start another <tag>page</tag>.</p></li>
+          <li><p><alert>The picture does not appear.</alert> TikZ pictures are drawn by <latex/> while you build. Look for a <latex/> error in the build messages, fix it, and build again.</p></li>
+          <li><p><alert>Both pictures appear.</alert> One of them is missing its <attr>component</attr>.</p></li>
+          <li><p><alert>Two pictures share a <attr>label</attr>.</alert> Each <tag>latex-image</tag> needs its own, because the label becomes a file name.</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+  </page>
+</handout>

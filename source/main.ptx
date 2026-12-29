@@ -1,73 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- This is the main course file for ... . It is used to generate all the public facing course materials so those can be hosted online.  -->
-<pretext xmlns:xi="http://www.w3.org/2001/XInclude">
-  <!-- Include common macros etc: -->
-  <xi:include href="./docinfo.ptx" />
-  <!-- By creating a PreTeXt "book" for the course, we can split components into "chapters" -->
-  <book>
-    <title>Course Name (change me)</title>
+<!-- This is the main file.  It decides which pages are in the course and in -->
+<!-- what order.  Each page is in a file of its own, pulled in by xi:include -->
+<!-- (the PreTeXt version of \input).                                        -->
+<!--                                                                         -->
+<!-- To hold a page back, put comment marks around its xi:include line.      -->
 
-    <subtitle>MATH xxx Semester 20xx</subtitle>
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="en-US">
 
-    <!-- Optional: include frontmatter with author info and date -->
-    <xi:include href="./frontmatter.ptx" />
+  <xi:include href="./docinfo.ptx"/>
 
-    <chapter xml:id="course-documents">
+  <book xml:id="sample_course">
+    <title>Your Course in <pretext/></title>
+    <subtitle>A sample</subtitle>
+
+    <xi:include href="./frontmatter.ptx"/>
+
+    <chapter xml:id="course_documents">
       <title>Course Documents</title>
-
-      <!-- Course syllabus -->
-      <xi:include href="./syllabus/syllabus.ptx" />
-      <!-- Other documents could go here, like a schedule, project description, etc. -->
-    </chapter>
-
-    <chapter xml:id="course-notes">
-      <title>Course Notes</title>
-
       <introduction>
         <p>
-          The following notes are intended to remind you what we covered each week.
-          They are not a substitute for attending class and not a substitute for reading the textbook.
+          The syllabus, plus two pages for you: how this project is organized, and how to bring in the <latex/> you already have.
+          This blurb lives in <c>main.ptx</c> and is a good place to put a summary of what the chapter (in this case) is covering.
         </p>
       </introduction>
-
-      <xi:include href="./notes/week01.ptx"/>
-      <xi:include href="./notes/week02.ptx"/>
-      <!-- etc. -->
-
+      <xi:include href="./syllabus/syllabus.ptx"/>
+      <xi:include href="./handouts/how_built.ptx"/>
+      <xi:include href="./handouts/converting.ptx"/>
     </chapter>
 
-
-    <chapter xml:id="activities">
-      <title>In-Class Activities</title>
-
+    <chapter xml:id="lecture_notes">
+      <title>Lecture Notes</title>
       <introduction>
         <p>
-          These are copies of the in-class activities distributed during the semester.
+          Guided notes with blanks for students to fill in, which you later replace with solutions.
+          <xref ref="sec_1_1" text="title"/> has been released to students, and <xref ref="sec_1_2" text="title"/> has not.
         </p>
       </introduction>
-
-      <!-- Remove the example and replace with your own activities -->
-      <xi:include href="./activities/01-intro-activity.ptx"/>
-
-      <!-- Add more xi:include files here to include them in the main course -->
+      <xi:include href="./notes/sec_1_1.ptx"/>
+      <xi:include href="./notes/sec_1_2.ptx"/>
+      <xi:include href="./notes/sec_1_3.ptx"/>
     </chapter>
 
-    <chapter xml:id="handouts">
-      <title>Handouts</title>
-      <!-- Include handouts -->
-      <!--<xi:include href="./handouts/handout-filename.ptx"/>-->
+    <chapter xml:id="worksheets">
+      <title>In-Class Worksheets</title>
+      <introduction>
+        <p>
+          Worksheets are written for paper first.
+          Open one, then click the printer icon beside its title to see the printed pages.
+        </p>
+      </introduction>
+      <xi:include href="./activities/worksheet_1.ptx"/>
+      <xi:include href="./activities/worksheet_2.ptx"/>
     </chapter>
 
-    <chapter xml:id="homework">
-      <title>Homework</title>
-
-      <!-- Include homework files -->
-      <!--<xi:include href="./homework/homework01.ptx"/>-->
-
+    <chapter xml:id="projects">
+      <title>Mini-Projects</title>
+      <introduction>
+        <p>
+          A longer worksheet, with a cover page and problems that run over several pages.
+        </p>
+      </introduction>
+      <xi:include href="./projects/project_1.ptx"/>
     </chapter>
 
-    <!-- Include additional chapters for other categories -->
+    <chapter xml:id="exam_reviews">
+      <title>Exam Reviews</title>
+      <introduction>
+        <p>
+          Practice problems that students can check themselves, on screen or on paper.
+        </p>
+      </introduction>
+      <xi:include href="./exams/exam1_review.ptx"/>
+    </chapter>
 
-    </book>
-  </pretext>
+    <chapter xml:id="semester">
+      <title>Running the Semester</title>
+      <introduction>
+        <p>
+          The weekly routine, and three ways to give the course to your students.
+        </p>
+      </introduction>
+      <xi:include href="./handouts/semester.ptx"/>
+    </chapter>
+
+    <chapter xml:id="resources">
+      <title>Resources</title>
+      <xi:include href="./resources/where_next.ptx"/>
+      <xi:include href="./resources/references.ptx"/>
+    </chapter>
+
+  </book>
+</pretext>

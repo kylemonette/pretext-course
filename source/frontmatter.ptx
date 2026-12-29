@@ -1,24 +1,133 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- This frontmatter division will contain all content before the -->
-<!-- first chapter. Fill in and comment/uncomment to see how this -->
-<!-- works. -->
 
-<frontmatter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="frontmatter">
+<frontmatter xml:id="frontmatter">
+
   <bibinfo>
     <author>
-      <personname>Instructor Lastname</personname>
-      <department>Mathematical Sciences</department>
-      <institution>University of Templates</institution>
+      <personname>Kyle Monette</personname>
     </author>
-    <date>
-      Last Updated: <today />
-    </date>
+    <date>Last updated: <today/></date>
   </bibinfo>
 
-  <!-- This displays the title page information -->
   <titlepage>
     <titlepage-items/>
   </titlepage>
 
-</frontmatter>
+  <preface xml:id="start_here">
+    <title>Start Here</title>
 
+    <p>
+      This is a small sample course for math instructors who know <latex/> and have never used <pretext/>.
+      It is laid out like a real one, my Introduction to Linear Algebra: a syllabus, lecture notes, worksheets, a mini-project, and an exam review.
+    </p>
+
+    <paragraphs>
+        <title>Link to GitHub Repository</title>
+        <p>
+            <url href="">Click Here</url> to access the entire GitHub repository that contains the source for this project.
+        </p>
+    </paragraphs> 
+
+
+    <paragraphs>
+      <title>How to Use It</title>
+      <p>
+        <ol>
+          <li><p>Open a page in your browser and its source file in your editor, side by side. Or, use the <q>live preview</q> in VS-Code (details later).</p></li>
+          <li><p>Try doing the tasks on each page, then rebuild and look again.</p></li>
+          <li><p>Feel free to use some pages here as a template or a resource to begin creating your own course.</p></li>
+        </ol>
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Choose Where to Work</title>
+      <tabular row-headers="yes" top="minor" bottom="minor">
+        <col width="20%"/>
+        <col width="40%"/>
+        <col width="40%"/>
+        <row header="yes" bottom="minor">
+          <cell>Option</cell>
+          <cell>What you need</cell>
+          <cell>Good for</cell>
+        </row>
+        <row>
+          <cell><p><url href="https://pretext.plus">PreTeXt.Plus</url></p></cell>
+          <cell><p>A browser and an account. Nothing to install.</p></cell>
+          <cell><p>Trying <pretext/> today, or writing one document.</p></cell>
+        </row>
+        <row>
+          <cell><p>GitHub Codespaces</p></cell>
+          <cell><p>A browser and a GitHub account.</p></cell>
+          <cell><p>A full course like this one, without installing anything.</p></cell>
+        </row>
+        <row>
+          <cell><p>Your own computer</p></cell>
+          <cell><p>VS Code, the PreTeXt-tools extension, and the <pretext/> command-line tool.</p></cell>
+          <cell><p>A full course you will edit very often. This is what I use.</p></cell>
+        </row>
+      </tabular>
+
+      <p>
+          It is my understanding that students and faculty can get GitHub Pro for free.
+          This allows you to have more storage in codespaces and increases your <q>actions</q> quota that is necessary for building <pretext/> documents, no matter the medium used.
+          Nevertheless, you <em>can</em> do all the above for free.
+      </p>
+
+
+      <p>
+      <alert>NOTE WELL:</alert> When you deploy your course to a webpage, it is publicly accessible, though not searchable on the internet, so most likely the only people that find it are those with a direct link.
+      However, you can <alert>ONLY</alert> set your GitHub repository to private and have a public webpage with a GitHub Pro account.
+      That is, with only a free GitHub plan, your repository must be publicly available!!
+      Unless you pay for Pro, DO NOT put anything in your repository that you want to keep private!
+      This point alone might convince you that getting Pro is worth it!
+      </p>
+
+      <p>
+          <alert>Caution:</alert> As previously mentioned, <q>compiling</q> documents does use your <q>action</q> credits on GitHub.
+          Unlike <latex/>, I recommend you do not build (and <em>especially</em> deploy) documents that frequently because it will quickly consume your usage.
+          A remedy is to use the live-preview feature from the CLI in VS-Code.
+      </p>
+
+
+      <p>
+        I will not repeat the setup steps, because Geoff Cox has already written them well.
+        For PreTeXt.Plus, follow the self-paced tutorial in that workshop <xref ref="bib_workshop"/>.
+        For Codespaces or your own computer, follow its <url href="https://geoff-cox.github.io/maa26-pretext-workshop/hub/chp-codespace-guide.html">Level-Up Guide</url>.
+        This sample course has many files and its own settings, so use one of those last two for it.
+      </p>
+
+    </paragraphs>
+
+
+    <paragraphs>
+      <title>Three Things to Try First</title>
+      <p>
+        <ol>
+          <li>
+            <p>
+              Open <c>source/main.ptx</c> and change the title of the book.
+            </p>
+          </li>
+          <li>
+            <p>
+              In a terminal, build the site and open it:
+            </p>
+            <console>
+              <input prompt="$ ">pretext build course</input>
+              <input prompt="$ ">pretext view course</input>
+            </console>
+          </li>
+          <li>
+            <p>
+              Look at <xref ref="sec_1_2" text="title"/>, which is full of blanks.
+              Then open <c>publication/publication.ptx</c>, change <c>sec12_space</c> to <c>sec12_sol</c>, and build again.
+              The blanks are now solutions.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </paragraphs>
+  </preface>
+
+</frontmatter>

@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- These solutions have no component, so students can always open them. -->
+<worksheet xml:id="exam1_review">
+  <title>Exam 1 Review</title>
+
+  <page>
+    <p>
+      Unlike the other worksheets, this one is meant for the screen.
+      Students answer, check themselves, and open a solution when they are stuck.
+    </p>
+
+    <p>
+      There are many more kinds, including fill in the blank and putting the steps of a proof in order.
+      The <pretext/> Guide lists them all <xref ref="bib_exercises"/>.
+    </p>
+
+    <exercise label="review_true_false">
+      <title>True or False</title>
+      <statement correct="no">
+        <p>
+          A system of two linear equations in <m>x</m> and <m>y</m> can have exactly two solutions.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Picture two lines. In how many points can they meet?
+        </p>
+      </feedback>
+      <solution>
+        <p>
+          False. Two lines meet at one point, at no points, or everywhere.
+        </p>
+      </solution>
+    </exercise>
+
+    <exercise label="review_multiple_choice">
+      <title>Multiple Choice</title>
+      <statement>
+        <p>
+          For which value of <m>h</m> does this system have no solution?
+          <md>
+            <mrow>x + 2y \amp = 3</mrow>
+            <mrow>2x + hy \amp = 7</mrow>
+          </md>
+        </p>
+      </statement>
+      <choices randomize="yes">
+        <choice correct="yes">
+          <statement><p><m>h = 4</m></p></statement>
+          <feedback><p>Correct. The lines are parallel, but they are not the same line.</p></feedback>
+        </choice>
+        <choice>
+          <statement><p><m>h = 2</m></p></statement>
+          <feedback><p>Compare the slopes of the two lines when <m>h = 2</m>.</p></feedback>
+        </choice>
+        <choice>
+          <statement><p><m>h = -4</m></p></statement>
+          <feedback><p>Check the sign. What happens when you subtract twice the first equation from the second?</p></feedback>
+        </choice>
+      </choices>
+      <solution>
+        <p>
+          Subtracting twice the first equation from the second gives <m>(h - 4)y = 1</m>.
+          This is impossible exactly when <m>h = 4</m>.
+        </p>
+      </solution>
+    </exercise>
+
+    <exercise label="review_matching">
+      <title>Matching</title>
+      <statement>
+        <p>
+          Match each augmented matrix to the solutions of its system.
+        </p>
+      </statement>
+      <cardsort>
+        <match>
+          <premise order="3"><m>\mat{rr|r} 1 \amp 0 \amp 2 \\ 0 \amp 1 \amp 1 \\ \rix</m></premise>
+          <response>Only <m>(2, 1)</m></response>
+        </match>
+        <match>
+          <premise order="1"><m>\mat{rr|r} 1 \amp 0 \amp 1 \\ 0 \amp 1 \amp 2 \\ \rix</m></premise>
+          <response>Only <m>(1, 2)</m></response>
+        </match>
+        <match>
+          <premise order="4"><m>\mat{rr|r} 1 \amp 1 \amp 3 \\ 0 \amp 0 \amp 0 \\ \rix</m></premise>
+          <response>Infinitely many solutions</response>
+        </match>
+        <match>
+          <premise order="2"><m>\mat{rr|r} 1 \amp 1 \amp 3 \\ 0 \amp 0 \amp 1 \\ \rix</m></premise>
+          <response>No solution</response>
+        </match>
+      </cardsort>
+      <solution>
+        <p>
+          Turn each row back into an equation.
+          For example, a last row of <m>0 \; 0 \; 1</m> says <m>0 = 1</m>, so that system has no solution.
+        </p>
+      </solution>
+    </exercise>
+
+    <exercise workspace="2in">
+      <title>Show Your Work</title>
+      <statement>
+        <p>
+          Solve the linear system.
+          <md>
+            <mrow>3x + 2y \amp = 8</mrow>
+            <mrow>x - y \amp = 1</mrow>
+          </md>
+        </p>
+      </statement>
+      <hint>
+        <p>
+          Multiply the second equation by <m>2</m>, then add.
+        </p>
+      </hint>
+      <answer>
+        <p>
+          <m>(2, 1)</m>
+        </p>
+      </answer>
+      <solution>
+        <p>
+          Twice the second equation is <m>2x - 2y = 2</m>.
+          Adding this to the first gives <m>5x = 10</m>, so <m>x = 2</m> and <m>y = x - 1 = 1</m>.
+        </p>
+      </solution>
+    </exercise>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>The Lines That Matter</title>
+      <p>
+        Each kind of question is an ordinary <tag>exercise</tag> with one extra piece.
+        For true or false, say which is right on the <tag>statement</tag>:
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<exercise label="review_true_false">
+  <statement correct="no"><p> A system of ... </p></statement>
+  <feedback><p> Picture two lines ... </p></feedback>
+  <solution><p> False. Two lines ... </p></solution>
+</exercise>
+]]></code>
+      </program>
+      <p>
+        For multiple choice, list the choices and mark the correct one.
+        With <c>randomize="yes"</c>, students see them in different orders:
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<choices randomize="yes">
+  <choice correct="yes">
+    <statement><p><m>h = 4</m></p></statement>
+    <feedback><p> Correct. The lines are parallel ... </p></feedback>
+  </choice>
+  <choice> ... </choice>
+</choices>
+]]></code>
+      </program>
+      <p>
+        For matching, write each correct pair together.
+        The <attr>order</attr> numbers say how to shuffle the left side, so that the answers do not line up:
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<cardsort>
+  <match>
+    <premise order="3"> a matrix </premise>
+    <response> its solutions </response>
+  </match>
+  <match> ... </match>
+</cardsort>
+]]></code>
+      </program>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>Hints, Answers, and Solutions</title>
+      <p>
+        The last question has all three, and each opens with its own click.
+        They must come in that order: <tag>hint</tag>, <tag>answer</tag>, <tag>solution</tag>.
+        A good answer is short enough to check against, and a good solution shows the steps.
+      </p>
+      <p>
+        None of them has a <attr>component</attr>, so they are always available.
+        If you would rather hold the solutions until the day before the exam, label them <c>exam1_sol</c> and follow <xref ref="worksheet_2" text="title"/>.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Try It</title>
+      <p>
+        <ol>
+          <li><p>Add a fourth choice to the multiple-choice question, with feedback that points out the mistake behind it.</p></li>
+          <li><p>Add a fifth pair to the matching question. Give its <tag>premise</tag> an <attr>order</attr> that no other pair uses.</p></li>
+        </ol>
+      </p>
+    </paragraphs>
+
+  </page>
+</worksheet>

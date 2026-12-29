@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<handout xml:id="how_built">
+  <title>How This Course Is Built</title>
+
+  <page>
+    <p>
+      A <latex/> course is often a folder of separate <c>.tex</c> files.
+      A <pretext/> course is one project that builds into one website.
+      You will edit only a few of its files.
+    </p>
+
+    <tabular top="minor" bottom="minor">
+      <col width="36%"/>
+      <col width="42%"/>
+      <col width="22%"/>
+      <row header="yes" bottom="minor">
+        <cell>File or folder</cell>
+        <cell>What it does</cell>
+        <cell>You will edit it</cell>
+      </row>
+      <row>
+        <cell><p><c>source/notes/</c>, <c>source/activities/</c>, and the other <c>source</c> folders</p></cell>
+        <cell><p>Your writing, one file per page of the site</p></cell>
+        <cell><p>Daily</p></cell>
+      </row>
+      <row>
+        <cell><p><c>publication/publication.ptx</c></p></cell>
+        <cell><p>Settings, including which solutions are showing</p></cell>
+        <cell><p>After most classes</p></cell>
+      </row>
+      <row>
+        <cell><p><c>source/main.ptx</c></p></cell>
+        <cell><p>The list of pages, in order</p></cell>
+        <cell><p>When you add a page</p></cell>
+      </row>
+      <row>
+        <cell><p><c>assets/</c></p></cell>
+        <cell><p>Pictures, downloads, and interactives</p></cell>
+        <cell><p>When you add one</p></cell>
+      </row>
+      <row>
+        <cell><p><c>source/docinfo.ptx</c></p></cell>
+        <cell><p>Your macros and TikZ packages</p></cell>
+        <cell><p>Once, then rarely</p></cell>
+      </row>
+      <row>
+        <cell><p><c>project.ptx</c></p></cell>
+        <cell><p>The list of things you can build: website, PDF, LMS package</p></cell>
+        <cell><p>Almost never</p></cell>
+      </row>
+    </tabular>
+
+    <paragraphs>
+      <title>Adding a Page</title>
+      <p>
+        <ol>
+          <li><p>Copy <c>source/notes/section-template.ptx</c> or <c>source/activities/activity-template.ptx</c> and give the copy a new name.</p></li>
+          <li><p>Inside the copy, change the title and the <attr>xml:id</attr>. No two pages may share an <attr>xml:id</attr>.</p></li>
+          <li>
+            <p>Add one line to <c>source/main.ptx</c>, where you want the page to appear:</p>
+            <program language="xml">
+              <code><![CDATA[
+<xi:include href="./notes/sec_1_4.ptx"/>
+]]></code>
+            </program>
+          </li>
+        </ol>
+        If you skip the last step, nothing breaks, but the page is not in the course.
+        That is also how you write ahead without students seeing it.
+      </p>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>What You Already Know, in <pretext/></title>
+      <p>
+        The math inside a formula is still <latex/>.
+        Everything around it changes from commands to tags.
+      </p>
+      <tabular top="minor" bottom="minor">
+        <col width="44%"/>
+        <col width="56%"/>
+        <row header="yes" bottom="minor">
+          <cell><latex/></cell>
+          <cell><pretext/></cell>
+        </row>
+        <row>
+          <cell><p>A blank line between paragraphs</p></cell>
+          <cell><p><c>&lt;p&gt; ... &lt;/p&gt;</c> around each paragraph</p></cell>
+        </row>
+        <row>
+          <cell><p><c>$x^2$</c></p></cell>
+          <cell><p><c>&lt;m&gt;x^2&lt;/m&gt;</c></p></cell>
+        </row>
+        <row>
+          <cell><p><c>\[ ... \]</c></p></cell>
+          <cell><p><c>&lt;md&gt; ... &lt;/md&gt;</c>, inside a paragraph</p></cell>
+        </row>
+        <row>
+          <cell><p>A line of <c>align</c>, ending in <c>\\</c></p></cell>
+          <cell><p><c>&lt;mrow&gt; ... &lt;/mrow&gt;</c> inside <tag>md</tag></p></cell>
+        </row>
+        <row>
+          <cell><p><c>&amp;</c> for alignment, and <c>&lt;</c></p></cell>
+          <cell><p><c>\amp</c> and <c>\lt</c></p></cell>
+        </row>
+        <row>
+          <cell><p><c>\emph{word}</c></p></cell>
+          <cell><p><c>&lt;em&gt;word&lt;/em&gt;</c></p></cell>
+        </row>
+        <row>
+          <cell><p><c>\textbf{word}</c></p></cell>
+          <cell><p><tag>term</tag> for a word being defined, <tag>alert</tag> for a warning</p></cell>
+        </row>
+        <row>
+          <cell><p><c>\begin{definition}</c></p></cell>
+          <cell><p><tag>definition</tag>, with a <tag>statement</tag> inside</p></cell>
+        </row>
+        <row>
+          <cell><p><c>\label</c> and <c>\ref</c></p></cell>
+          <cell><p><attr>xml:id</attr> and <tag>xref</tag></p></cell>
+        </row>
+        <row>
+          <cell><p><c>\vspace{2in}</c></p></cell>
+          <cell><p><c>workspace="2in"</c></p></cell>
+        </row>
+        <row>
+          <cell><p><c>\newpage</c></p></cell>
+          <cell><p><c>&lt;page&gt; ... &lt;/page&gt;</c> around each printed page</p></cell>
+        </row>
+        <row>
+          <cell><p><c>\input{file}</c></p></cell>
+          <cell><p><tag>xi:include</tag></p></cell>
+        </row>
+      </tabular>
+      <p>
+        For a longer list with a pattern to copy for each, keep Geoff Cox's <url href="https://geoff-cox.github.io/maa26-pretext-workshop/hub/sec-cheatsheet.html"><pretext/> Cheatsheet</url> open while you write <xref ref="bib_workshop"/>.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>What Usually Goes Wrong</title>
+      <p>
+        <ul>
+          <li><p><alert>A tag is not closed.</alert> The build stops and names a line number. The mistake is on that line or somewhere above it.</p></li>
+          <li><p><alert>A bare ampersand.</alert> In ordinary text, write <c>&amp;amp;</c>. In math, write <c>\amp</c>.</p></li>
+          <li><p><alert>Text with no paragraph around it.</alert> If a sentence is missing from the page, check that it is inside <tag>p</tag>.</p></li>
+        </ul>
+        The VS Code extension underlines most of these as you type, which is the best reason to use it.
+      </p>
+    </paragraphs>
+  </page>
+</handout>

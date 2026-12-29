@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- To start a new section of notes:                                       -->
+<!--   1. Copy this file and rename the copy, for example sec_1_4.ptx.      -->
+<!--   2. Change the xml:id, the title, and every secXX below.              -->
+<!--   3. Add an xi:include line for it in source/main.ptx.                 -->
+<!--   4. Add secXX_space to the version list in publication.ptx.           -->
+<handout xml:id="sec_X_X">
+  <title>Section X.X: Title</title>
+
+  <page>
+    <example>
+      <statement>
+        <p>
+          The question goes here.
+        </p>
+        <p component="secXX_space" workspace="3in"></p>
+      </statement>
+      <solution component="secXX_sol">
+        <p>
+          The solution goes here.
+        </p>
+      </solution>
+    </example>
+  </page>
+</handout>

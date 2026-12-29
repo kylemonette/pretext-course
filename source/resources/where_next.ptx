@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="where_next">
+  <title>Where to Go Next</title>
+
+  <p>
+    This course covers what I use every week.
+    Everything else is explained somewhere below.
+  </p>
+
+  <paragraphs>
+    <title>If You Want To...</title>
+    <p>
+      <dl width="wide">
+        <li>
+          <title>Get set up for the first time</title>
+          <p>Use Geoff Cox's workshop <xref ref="bib_workshop"/>. It covers PreTeXt.Plus and Codespaces, and it has practice projects to work through.</p>
+        </li>
+        <li>
+          <title>Try <pretext/> without installing anything</title>
+          <p>Use PreTeXt.Plus <xref ref="bib_plus"/>.</p>
+        </li>
+        <li>
+          <title>Remember how to write something</title>
+          <p>Check the workshop's <url href="https://geoff-cox.github.io/maa26-pretext-workshop/hub/sec-cheatsheet.html">cheatsheet</url> first.</p>
+        </li>
+        <li>
+          <title>Find an example to copy</title>
+          <p>Search the annotated sample article <xref ref="bib_sample"/>. It uses nearly every feature and shows the source beside the result.</p>
+        </li>
+        <li>
+          <title>Look up the full rules for a tag or a setting</title>
+          <p>Use the <pretext/> Guide <xref ref="bib_guide"/>. It is long, so treat it as a reference and search it.</p>
+        </li>
+        <li>
+          <title>Convert a whole textbook</title>
+          <p>Read the Guide's page on <url href="https://pretextbook.org/doc/guide/html/latex-conversion.html">converting from <latex/></url>. For one worksheet, use <xref ref="converting" text="title"/>.</p>
+        </li>
+        <li>
+          <title>Write accessible pictures and pages</title>
+          <p>Read the workshop's <url href="https://geoff-cox.github.io/maa26-pretext-workshop/hub/chp-accessibility.html">accessibility chapter</url>, then the Guide's <url href="https://pretextbook.org/doc/guide/html/topic-accessibility.html">accessibility page</url>.</p>
+        </li>
+        <li>
+          <title>Collect scores from interactive questions</title>
+          <p>Look at Runestone Academy <xref ref="bib_runestone"/>, or at the Guide's page on <url href="https://pretextbook.org/doc/guide/html/overview-webwork.html">WeBWorK</url>.</p>
+        </li>
+        <li>
+          <title>See a full textbook with matching and other interactive questions</title>
+          <p>Browse <url href="https://runestone.academy/ns/books/published/applied-precalculus/applied-precalculus.html?mode=browsing">Applied Precalculus</url> on Runestone.</p>
+        </li>
+        <li>
+          <title>Ask a person</title>
+          <p>Post in the <url href="https://groups.google.com/g/pretext-support">pretext-support</url> group. The developers read it and answer beginners' questions.</p>
+        </li>
+      </dl>
+    </p>
+  </paragraphs>
+</section>

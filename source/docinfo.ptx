@@ -1,35 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- The docinfo block is the analogue to the latex preamble -->
-<!-- This is where you can define macros and other book-wide -->
-<!-- settings. -->
+<!-- This file does the job of your LaTeX preamble. -->
 <docinfo xmlns:xi="http://www.w3.org/2001/XInclude">
 
+  <!-- Images, downloads, and interactives live in the "assets" folder. -->
   <directories external="../assets"/>
 
-  <!-- macros for defining latex math shortcuts. It is good practice -->
-  <!-- to define these semantically, so that the macro relates to what-->
-  <!-- it defines. -->
+  <!-- Macros for math.  They work inside m and md, on screen and in print.  -->
+  <!-- Most \newcommand lines from your old preamble can be pasted here.     -->
+  <!-- Two characters need care: write \amp for the alignment character and  -->
+  <!-- \lt for a less-than sign.                                             -->
   <macros>
-    \newcommand{\N}{\mathbb N}
-    \newcommand{\Z}{\mathbb Z}
-    \newcommand{\Q}{\mathbb Q}
     \newcommand{\R}{\mathbb R}
+    \newcommand{\mat}[1]{\left[\begin{array}{@{}#1@{}}}
+    \newcommand{\rix}{\end{array}\right]}
   </macros>
 
-  <!-- If you put any latex-image elements you can include preambles -->
-  <!-- for those in the next element. -->
+  <!-- Packages and settings for TikZ pictures only. -->
   <latex-image-preamble>
     \usepackage{tikz, pgfplots}
-    \usetikzlibrary{positioning,matrix,arrows}
-    \usetikzlibrary{shapes,decorations,shadows,fadings,patterns}
-    \usetikzlibrary{decorations.markings}
+    \pgfplotsset{
+      compat=1.18,
+      courseaxes/.style={
+        axis lines=middle,
+        xmin=-1, xmax=5, ymin=-2, ymax=4,
+        xtick={1,2,3,4}, ytick={-1,1,2,3},
+        xlabel={$x$}, ylabel={$y$},
+        width=8cm, height=8cm
+      }
+    }
   </latex-image-preamble>
-
-  <!-- It is possible to rename elements: -->
-  <!-- <rename element="assemblage" xml:lang="en-US">Summary</rename> -->
-
-  <!-- Specify the default type of cross reference: -->
-  <!-- <cross-references text="type-global" /> -->
 
 </docinfo>

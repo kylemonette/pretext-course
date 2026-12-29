@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<handout xml:id="converting">
+  <title>Bringing In Your Existing <latex/></title>
+
+  <page>
+    <p>
+      No converter is perfect, but you do not have to retype your course.
+      Expect the text and the math to come through well, and expect to redo the layout yourself.
+    </p>
+
+    <aside>
+      <title>If you read about <c>pretext import</c></title>
+      <p>
+        Older tutorials mention this command.
+        It was experimental, and it was removed from the command-line tool in version 2.50.0, in August 2026 <xref ref="bib_changelog"/>.
+        Use one of the routes below instead.
+      </p>
+    </aside>
+
+    <paragraphs>
+      <title>Route 1: VS Code (RECOMMENDED)</title>
+      <p>
+        Install the PreTeXt-tools extension <xref ref="bib_vscode"/>, open the Command Palette, and type <q>PreTeXt</q>.
+        Three commands matter:
+        <dl width="wide">
+          <li>
+            <title>Insert file as division of document</title>
+            <p>Converts a whole file, such as one old worksheet, and includes it at your cursor. This is the one to use when adding to a course like this.</p>
+          </li>
+          <li>
+            <title>Paste and Convert to PreTeXt</title>
+            <p>Converts whatever you just copied. It is handy for moving a few problems at a time.</p>
+          </li>
+          <li>
+            <title>Import from XXX</title>
+            <p>Turns a document into a new project of its own, and shows you a preview first.</p>
+          </li>
+        </dl>
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Route 2: Pandoc (NOT recommended!)</title>
+      <p>
+        Pandoc is a free document converter, and Oscar Levin maintains an add-on that teaches it to write <pretext/>.
+        Install Pandoc, download the three <c>.lua</c> files from the project page <xref ref="bib_pandoc"/> into the folder with your <c>.tex</c> file, and run:
+      </p>
+      <console>
+        <input prompt="$ ">pandoc old-worksheet.tex -f pretext-latex-reader.lua -t pretext.lua -o new-worksheet.ptx</input>
+      </console>
+      <p>
+        This route is worth the setup when you have a folder full of files to convert.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Route 3: PreTeXt.Plus</title>
+      <p>
+        If you are not ready for a full project, PreTeXt.Plus lets you write in a <latex/>-like style in the browser <xref ref="bib_plus"/>.
+        You can export the project later and keep working on your own computer.
+      </p>
+    </paragraphs>
+  </page>
+
+  <page>
+
+    <paragraphs>
+      <title>Before and After</title>
+      <p>
+        Here is one problem from a <latex/> worksheet:
+      </p>
+      <program language="latex">
+        <code><![CDATA[
+\item Consider the linear system
+\begin{align*}
+  x + y &= 3 \\
+  x - y &= 1.
+\end{align*}
+\begin{enumerate}
+  \item Solve the system. \vspace{2in}
+  \item Check your answer. \vspace{1in}
+\end{enumerate}
+]]></code>
+      </program>
+      <p>
+        And here it is after the cleanup:
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<exercise>
+  <introduction>
+    <p>
+      Consider the linear system
+      <md>
+        <mrow>x + y \amp = 3</mrow>
+        <mrow>x - y \amp = 1.</mrow>
+      </md>
+    </p>
+  </introduction>
+  <task workspace="2in">
+    <statement><p>Solve the system.</p></statement>
+  </task>
+  <task workspace="1in">
+    <statement><p>Check your answer.</p></statement>
+  </task>
+</exercise>
+]]></code>
+      </program>
+
+
+<remark>
+  <p>
+      The <c>workspace</c> feature is <alert>VERY</alert> important, and is discussed later on!
+  </p>
+</remark> 
+
+
+    </paragraphs>
+
+    <paragraphs>
+      <title>Try It</title>
+      <p>
+        Download <dataurl source="latex/old-worksheet.tex">this short <latex/> worksheet</dataurl>, convert it by whichever route you like, and work through the list.
+        Then do the same with the shortest worksheet you own.
+        Start with something short, because the second one always goes faster.
+      </p>
+    </paragraphs>
+  </page>
+</handout>

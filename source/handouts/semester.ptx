@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<handout xml:id="semester_handout">
+  <title>Sharing and Updating Your Course</title>
+
+  <page>
+    <paragraphs>
+      <title>The Weekly Routine</title>
+      <p>
+        Once the course is set up, most weeks look like this:
+        <ol>
+          <li><p><em>Before class.</em> Write the section with its solutions, and put its <c>_space</c> label on the version list. Print the blank copy, or let students print it.</p></li>
+          <li><p><em>After class.</em> Change <c>_space</c> to <c>_sol</c>.</p></li>
+          <li><p><em>When a worksheet is due.</em> Add its <c>_sol</c> label.</p></li>
+          <li>
+            <p>Build, look it over, and publish:</p>
+            <console>
+              <input prompt="$ ">pretext build course</input>
+              <input prompt="$ ">pretext view course</input>
+              <input prompt="$ ">pretext deploy -u</input>
+            </console>
+          </li>
+        </ol>
+        The last command puts the site on GitHub Pages, which is free when your repository is public.
+        The first time takes some setup, and the workshop has the <url href="https://geoff-cox.github.io/maa26-pretext-workshop/hub/codespace-deploy.html">steps with pictures</url> <xref ref="bib_workshop"/>.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Three Ways to Share It</title>
+      <tabular top="minor" bottom="minor">
+        <col width="22%"/>
+        <col width="26%"/>
+        <col width="26%"/>
+        <col width="26%"/>
+        <row header="yes" bottom="minor">
+          <cell></cell>
+          <cell>A link</cell>
+          <cell>An iframe in the LMS</cell>
+          <cell>A SCORM package</cell>
+        </row>
+        <row>
+          <cell><p>Where students read it</p></cell>
+          <cell><p>Your website</p></cell>
+          <cell><p>Looks like the LMS, but is your website</p></cell>
+          <cell><p>Inside the LMS</p></cell>
+        </row>
+        <row>
+          <cell><p>Private</p></cell>
+          <cell><p>No</p></cell>
+          <cell><p>No</p></cell>
+          <cell><p>Yes</p></cell>
+        </row>
+        <row>
+          <cell><p>When you make a change</p></cell>
+          <cell><p>Publish once</p></cell>
+          <cell><p>Publish once</p></cell>
+          <cell><p>Build and upload again</p></cell>
+        </row>
+        <row>
+          <cell><p>Moving around the course</p></cell>
+          <cell><p>Easy</p></cell>
+          <cell><p>Harder, unless opened in a new tab</p></cell>
+          <cell><p>A little clunky</p></cell>
+        </row>
+      </tabular>
+      <p>
+        My advice is to start with a link.
+        You can always add one of the others later, from the same source.
+      </p>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>Option 1: Give Students a Link</title>
+      <p>
+        Post the address of your site in the LMS, and you are done.
+        My students preferred this to the other two.
+        They get the table of contents, the search box, and the whole window, and it works well on a phone.
+      </p>
+      <p>
+        Anyone with the address can read the site.
+        This course sets <c>visibility="unlisted"</c> in the publication file, which asks search engines not to list it.
+        That is a request, not a lock, so do not publish anything that must stay private.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Option 2: Show Pages Inside the LMS</title>
+      <p>
+        An iframe is a window in one web page that shows another.
+        Students see your page inside Brightspace, although it still lives on your website.
+        Whenever you publish a change, Brightspace shows it too.
+        <ol>
+          <li><p>Publish your site.</p></li>
+          <li><p>Open the page you want and click its <q>Embed</q> button, which copies a line of code. The button is there because this course sets <c>embed-button="yes"</c>.</p></li>
+          <li><p>In Brightspace, create a page and use the editor's option to insert or embed code. Paste the line and save.</p></li>
+        </ol>
+        The embedded page has no table of contents and no navigation <xref ref="bib_lms"/>.
+        That suits a single worksheet, but it makes a whole course harder to move around in.
+        Put an ordinary link above the iframe, so students can open the page in a new tab.
+      </p>
+    </paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>Option 3: Upload a SCORM Package</title>
+      <p>
+        SCORM is a standard format for course material that an LMS can open.
+        <pretext/> puts the site into one <c>.zip</c> file, and you upload that file to the LMS.
+        Nothing is on the public web, so only people enrolled in the course can see it.
+      </p>
+      <console>
+        <input prompt="$ ">pretext build course-scorm</input>
+      </console>
+      <p>
+        Look for the <c>.zip</c> file in <c>output/course-scorm</c>.
+        In Brightspace, upload it as a SCORM package from the menu that adds content.
+        To make a separate package for each worksheet instead, build <c>worksheets-scorm</c>.
+      </p>
+      <p>
+        The cost is convenience.
+        The package is a copy, so fixing one typo means building it and uploading it again.
+        It is also a little clunky to read inside the LMS window.
+        I would use it for material that must stay private, such as exam solutions, and use a link for everything else.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Try It</title>
+      <p>
+        Publish the site, then add one worksheet to an empty LMS page both ways: as a link and as an iframe.
+        Use the LMS's option to view the course as a student, and decide which you would rather use.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>What Usually Goes Wrong</title>
+      <p>
+        <ul>
+          <li><p><alert>The site did not change.</alert> Building changes only your own copy. Students see nothing new until you publish, or until you upload the new package.</p></li>
+          <li><p><alert>You see the old page after publishing.</alert> Wait a few minutes, then reload.</p></li>
+          <li><p><alert>Solutions came out early.</alert> Read the version list before you publish. It is one line, and it tells you exactly what students will see.</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+  </page>
+</handout>

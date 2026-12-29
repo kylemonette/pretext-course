@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<references xml:id="references">
+  <title>Sources</title>
+
+  <biblio type="raw" xml:id="bib_guide">
+    <title>The PreTeXt Guide</title>. The official documentation. <url href="https://pretextbook.org/doc/guide/html/guide-toc.html"/>. Source: <url href="https://github.com/PreTeXtBook/pretext"/>.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib_workshop">
+    Geoff Cox, <title>MAA 2026 PreTeXt Workshop</title>. <url href="https://geoff-cox.github.io/maa26-pretext-workshop/hub/root-1-2.html"/>. Source: <url href="https://github.com/geoff-cox/maa26-pretext-workshop"/>.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib_plus">
+    <title>PreTeXt.Plus</title>. An online editor for <pretext/>. <url href="https://pretext.plus"/>.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib_sample">
+    <title>The PreTeXt Sample Article, Annotated</title>. <url href="https://pretextbook.org/examples/sample-article/annotated/"/>.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib_versions">
+    <title>The PreTeXt Guide: Versions</title>. The rules for <attr>component</attr> and the version list. <url href="https://pretextbook.org/doc/guide/html/publisher-versions.html"/>.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib_exercises">
+    <title>The PreTeXt Guide: Interactive Exercises</title>. <url href="https://pretextbook.org/doc/guide/html/topic-interactive-exercises.html"/>.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib_lms">
+    <title>The PreTeXt Guide: HTML in an LMS</title>. The source for the notes on iframes and SCORM. <url href="https://pretextbook.org/doc/guide/html/lms-hosting.html"/>.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib_vscode">
+    Oscar Levin, <title>PreTeXt-tools</title>, an extension for VS Code. <url href="https://marketplace.visualstudio.com/items?itemName=oscarlevin.pretext-tools"/>.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib_pandoc">
+    Oscar Levin, <title>Pandoc to PreTeXt</title>. <url href="https://github.com/oscarlevin/pandoc-pretext"/>.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib_changelog">
+    <title>PreTeXt-CLI Changelog</title>. What changed in each version of the command-line tool. <url href="https://github.com/PreTeXtBook/pretext-cli/blob/main/CHANGELOG.md"/>.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib_jsxgraph">
+    <title>JSXGraph</title>. <url href="https://jsxgraph.org"/>.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib_runestone">
+    <title>Runestone Academy</title>. Hosts <pretext/> books and records student work. <url href="https://runestone.academy"/>.
+  </biblio>
+</references>

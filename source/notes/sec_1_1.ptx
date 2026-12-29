@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Lecture notes are a handout, so that students can print them. -->
+<!-- sec11_space marks the blanks, and sec11_sol marks what replaces them. -->
+<handout xml:id="sec_1_1">
+  <title>Section 1.1: Linear Systems (After Class)</title>
+
+  <page>
+    <p>
+      These are guided notes the way students see them <em>after</em> class.
+      Every solution is showing.
+      The next section is the same kind of page <em>before</em> class.
+    </p>
+
+    <definition xml:id="def_solution">
+      <title>Solution of a Linear System</title>
+      <statement>
+        <p>
+          A <term>solution</term> of a linear system is a list of numbers that makes every equation in the system true.
+        </p>
+      </statement>
+    </definition>
+
+    <example xml:id="ex_two_lines">
+      <title>One Example, Two Versions</title>
+      <statement>
+        <p>
+          Solve the linear system
+          <md>
+            <mrow>x + y \amp = 3</mrow>
+            <mrow>x - y \amp = 1.</mrow>
+          </md>
+        </p>
+        <p component="sec11_space" workspace="3in"></p>
+      </statement>
+      <solution component="sec11_sol">
+        <p>
+          Adding the equations gives <m>2x = 4</m>, so <m>x = 2</m>.
+          Then <m>y = 3 - 2 = 1</m>, and the solution is <m>(2, 1)</m>.
+        </p>
+      </solution>
+    </example>
+
+    <p>
+      How many solutions does this system have?
+    </p>
+    <p component="sec11_space" workspace="0.75in"></p>
+    <p component="sec11_sol">
+      <em>Exactly one, because the two lines cross at a single point.</em>
+    </p>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>The Lines That Matter</title>
+      <p>
+        The source of that example holds both versions at once.
+        Each has a label, called a <attr>component</attr>:
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<example>
+  <statement>
+    <p>Solve the linear system ... </p>
+    <p component="sec11_space" workspace="3in"></p>
+  </statement>
+  <solution component="sec11_sol">
+    <p>Adding the equations gives ... </p>
+  </solution>
+</example>
+]]></code>
+      </program>
+      <p>
+        One line in <c>publication/publication.ptx</c> says which labels to show:
+      </p>
+      <program language="xml">
+        <code><![CDATA[
+<version include="sec11_sol sec12_space ws1_sol"/>
+]]></code>
+      </program>
+      <p>
+        Anything with a label that is not on the list is left out of the site.
+        Anything with no label always appears, so most of your writing needs no label at all.
+        The question after the example uses the same idea with two ordinary paragraphs, which suits short answers.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Names Worth Copying</title>
+      <p>
+        <pretext/> does not care what the labels are called.
+        I use the section number, then <c>_space</c> or <c>_sol</c>.
+        In week ten you can then read the list and know exactly what students see.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Try It</title>
+      <p>
+        In the version list, change <c>sec11_sol</c> to <c>sec11_space</c> and rebuild.
+        The solutions on the first page disappear.
+        Click the printer icon to see the blanks, then change the list back.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>What Usually Goes Wrong</title>
+      <p>
+        <ul>
+          <li><p><alert>Both versions show at once.</alert> Both labels are on the list, or the <tag>version</tag> line is missing. With no list, everything is shown.</p></li>
+          <li><p><alert>Neither version shows.</alert> A label is misspelled in one of the two files. There is no warning for this.</p></li>
+          <li><p><alert>A link stops working.</alert> An <tag>xref</tag> points at something that is currently hidden. Link to the example, not to its solution.</p></li>
+          <li><p><alert>A curious student finds the solutions.</alert> Hidden solutions are not on the website, but they are still in your source files. If those are in a public GitHub repository, anyone can read them.</p></li>
+        </ul>
+        The full rules are in the <pretext/> Guide <xref ref="bib_versions"/>.
+      </p>
+    </paragraphs>
+  </page>
+</handout>
