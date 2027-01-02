@@ -18,7 +18,7 @@
 
     <p>
       This is a small sample course for math instructors who know <latex/> and have never used <pretext/>.
-      It is laid out like a real one, my Introduction to Linear Algebra: a syllabus, lecture notes, worksheets, a mini-project, and an exam review.
+      It is laid out like a real one, with a syllabus, lecture notes, worksheets, a mini-project, and an exam review.
     </p>
 
     <paragraphs>
@@ -34,7 +34,11 @@
     This course <alert>is not</alert> a complete <pretext/> tutorial. In my opinion, there is no point in rehashing the beautiful <url href="https://pretextbook.org/doc/guide/html/guide-toc.html">pretext documentation guide</url> here. Rather, this course explains some nuances that I have learned while building my own course, and I hope it serves as a good launching point for you.
 </p>
 <p>
-    That being said, in my opinion, the best way to get started is to <em>dig into the code</em>, learn the structure, and play around. The GitHub link above gives you access to the code that generates this project you are reading now. There are many other templates of courses as well; see <xref ref="where_next" text="title"/>. You may be able to find the author's GitHub account (hint: it's pretty easy with the URL of the site!) and then find their source code (or ask if they can share tidbits if it's private).
+    I am always happy to answer any questions, debug code, or offer advice!
+    Upon request, I can share parts of my linear algebra course with you to provide some examples of how I exclusively used <pretext/> for a semester's worth of material.
+</p>
+<p>
+    In my opinion, the best way to get started is to <em>dig into the code</em>, learn the structure, and play around. The GitHub link above gives you access to the code that generates this project you are reading now. There are many other templates of courses as well; see <xref ref="where_next" text="title"/>. You may be able to find the author's GitHub account (hint: it's pretty easy with the URL of the site!) and then find their source code (or ask if they can share tidbits if it's private).
 </p>
 </paragraphs> 
 
@@ -47,17 +51,6 @@
 </paragraphs> 
 
 
-
-    <paragraphs>
-      <title>How to Use It</title>
-      <p>
-        <ol>
-          <li><p>Open a page in your browser and its source file in your editor, side by side. Or, use the <q>live preview</q> in VS-Code (details later).</p></li>
-          <li><p>Try doing the tasks on each page, then rebuild and look again.</p></li>
-          <li><p>Feel free to use some pages here as a template or a resource to begin creating your own course.</p></li>
-        </ol>
-      </p>
-    </paragraphs>
 
     <paragraphs>
       <title>Choose Where to Work</title>
@@ -134,7 +127,8 @@
           </li>
           <li>
             <p>
-              In a terminal, build the site and open it:
+              Click the <pretext/> button at the bottom of the screen, and build and view the course.
+              Or, in a terminal in the project, build the site and open it:
             </p>
             <console>
               <input prompt="$ ">pretext build course</input>

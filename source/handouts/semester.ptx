@@ -90,17 +90,28 @@
       <title>Option 2: Show Pages Inside the LMS</title>
       <p>
         An iframe is a window in one web page that shows another.
-        Students see your page inside Brightspace, although it still lives on your website.
+        Students see your page inside Brightspace as if it was written there, although it still lives on your website.
         Whenever you publish a change, Brightspace shows it too.
         <ol>
           <li><p>Publish your site.</p></li>
           <li><p>Open the page you want and click its <q>Embed</q> button, which copies a line of code. The button is there because this course sets <c>embed-button="yes"</c>.</p></li>
           <li><p>In Brightspace, create a page and use the editor's option to insert or embed code. Paste the line and save.</p></li>
         </ol>
-        The embedded page has no table of contents and no navigation <xref ref="bib_lms"/>.
-        That suits a single worksheet, but it makes a whole course harder to move around in.
-        Put an ordinary link above the iframe, so students can open the page in a new tab.
+        For more information, see <xref ref="bib_lms"/>.
       </p>
+<p>
+Because the iframe is a smaller window in Brightspace, then<mdash/>unless you tell students to open it in a new tab<mdash/>it might be a slight annoyance to navigate through the pages.
+Rather than simply providing one iframe and using it for the whole course, an alternative is to embed multiple iframes for multiple resources.
+For example, you might embed the syllabus on one <q>page</q> on Brightspace, and then embed each week's material in separate pages as well.
+This means students will navigate through the actual pages on Brightspace rather than through the <pretext/> document structure itself.
+The former could be easier for students, but the latter requires more work on your part and, of course, the risk of embedding links becoming invalid if you make changes
+to the <pretext/> course structure during the semester.
+I'll let you decide which you would rather do.
+      </p>
+
+<p>
+    My recommendation: do Option 1 above, or do Option 2 but provide one iframe for the course and tell students to open it in a new page.
+</p>
     </paragraphs>
   </page>
 
@@ -118,13 +129,21 @@
       <p>
         Look for the <c>.zip</c> file in <c>output/course-scorm</c>.
         In Brightspace, upload it as a SCORM package from the menu that adds content.
+        You do <em>not need to</em> enable the grading capability through it.
         To make a separate package for each worksheet instead, build <c>worksheets-scorm</c>.
       </p>
       <p>
-        The cost is convenience.
+        <alert>The cost is convenience.</alert>
         The package is a copy, so fixing one typo means building it and uploading it again.
-        It is also a little clunky to read inside the LMS window.
-        I would use it for material that must stay private, such as exam solutions, and use a link for everything else.
+        I personally do <alert>not</alert> recommend using this option for the above reasons.
+      </p>
+
+      <p>
+          One option that is <alert>NOT FREE</alert> is to use <url href="https://support.scorm.com/hc/en-us/sections/201404326-Getting-Started-with-SCORM-Cloud">SCORM-Cloud</url>.
+          In summary, you upload a SCORM <c>.zip</c> to their server and they give you a <q>black box</q> file that goes onto Brightspace (as you would with the above instructions).
+          To make changes at any time, simply update the file on SCORM-Cloud, and the <q>black box</q> object is updated automatically without need to interact with Brightspace at all.
+          This ability to dynamically update the SCORM object that students see makes the updating process more efficient.
+          However, there is a quota on how many students can access this black box at a time; I believe it is approximately 5. Unless you pay for more usage.
       </p>
     </paragraphs>
 

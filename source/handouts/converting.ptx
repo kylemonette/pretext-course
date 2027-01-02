@@ -18,6 +18,21 @@
       </p>
     </aside>
 
+<paragraphs><title>Route 0: Using AI</title>
+<p>
+    Surely this is one of the first methods you thought of!
+    And, the answer is yes: you can definitely using AI to convert <latex/> to <pretext/>.
+    The challenge is how your AI model will know the correct syntax, tags, attributes, and placement of code.
+    You can tell it to look at the <url href="https://github.com/PreTeXtBook/pretext/blob/master/AGENTS.md">agents.md</url> file on the <pretext/> GitHub repository for reference,
+    which should work decently well, but don't expect this to be foolproof!
+</p>
+
+<p>
+    In fact, my recommendation<mdash/>especially if you are using <pretext/> for the first time<mdash/> is to use Option 1 below and then correct mistakes with AI if you are unsure.
+</p>
+</paragraphs> 
+
+
     <paragraphs>
       <title>Route 1: VS Code (RECOMMENDED)</title>
       <p>
@@ -54,6 +69,11 @@
       </p>
     </paragraphs>
 
+
+  </page>
+
+  <page>
+
     <paragraphs>
       <title>Route 3: PreTeXt.Plus</title>
       <p>
@@ -61,9 +81,7 @@
         You can export the project later and keep working on your own computer.
       </p>
     </paragraphs>
-  </page>
 
-  <page>
 
     <paragraphs>
       <title>Before and After</title>
@@ -109,6 +127,7 @@
       </program>
 
 
+
 <remark>
   <p>
       The <c>workspace</c> feature is <alert>VERY</alert> important, and is discussed later on!
@@ -118,6 +137,9 @@
 
     </paragraphs>
 
+</page>
+<page>
+
     <paragraphs>
       <title>Try It</title>
       <p>
@@ -126,5 +148,5 @@
         Start with something short, because the second one always goes faster.
       </p>
     </paragraphs>
-  </page>
+</page>
 </handout>

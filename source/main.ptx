@@ -11,8 +11,8 @@
   <xi:include href="./docinfo.ptx"/>
 
   <book xml:id="sample_course">
-    <title>Your Course in <pretext/></title>
-    <subtitle>A sample</subtitle>
+    <title>Using <pretext/></title>
+    <subtitle>A sample Course</subtitle>
 
     <xi:include href="./frontmatter.ptx"/>
 
